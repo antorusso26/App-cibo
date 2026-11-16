@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-09",
+ "aggiornato": "2026-11-16",
  "catene": [
   {
    "id": "esselunga",
@@ -71,6 +71,19 @@
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/763937/esselunga-cipolle-bianche-1-kg",
     "validoDal": null
    },
+   "lidl": {
+    "nome": "Deluxe Paté di \"Cipolla Rossa di Tropea Calabria IGP\"",
+    "marca": "Deluxe",
+    "prezzo": 1.79,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.19,
+    "unita": "kg",
+    "prezzoUnitario": 9.42,
+    "url": "https://www.lidl.it/p/deluxe-pate-di-cipolla-rossa-di-tropea-calabria-igp/p11141536",
+    "validoDal": "2026-11-18"
+   },
    "conad": {
     "nome": "Stima su prodotti simili",
     "marca": null,
@@ -93,24 +106,11 @@
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.1498,
+    "quantita": 0.15,
     "unita": "kg",
-    "prezzoUnitario": 9.21,
+    "prezzoUnitario": 9.2,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/763014/aglio-origine-italia-confezionato-150-g",
     "validoDal": null
-   },
-   "lidl": {
-    "nome": "Salsiccia di suino all'aglio",
-    "marca": null,
-    "prezzo": 3.69,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.5,
-    "unita": "kg",
-    "prezzoUnitario": 7.38,
-    "url": "https://www.lidl.it/p/salsiccia-di-suino-all-aglio/p11653904",
-    "validoDal": "2026-11-04"
    },
    "conad": {
     "nome": "Stima su prodotti simili",
@@ -119,9 +119,9 @@
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.1498,
+    "quantita": 0.15,
     "unita": "kg",
-    "prezzoUnitario": 9.21,
+    "prezzoUnitario": 9.2,
     "url": null,
     "stima": true
    }
@@ -158,26 +158,26 @@
    "esselunga": {
     "nome": "Melanzane",
     "marca": null,
-    "prezzo": 1.95,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
+    "prezzo": 1.48,
+    "prezzoPieno": 1.95,
+    "inOfferta": true,
+    "sconto": 24,
     "quantita": 1.0,
     "unita": "kg",
-    "prezzoUnitario": 1.95,
+    "prezzoUnitario": 1.48,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/763502/melanzane",
     "validoDal": null
    },
    "conad": {
     "nome": "Stima su prodotti simili",
     "marca": null,
-    "prezzo": 1.95,
+    "prezzo": 1.48,
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
     "quantita": 1.0,
     "unita": "kg",
-    "prezzoUnitario": 1.95,
+    "prezzoUnitario": 1.48,
     "url": null,
     "stima": true
    }
@@ -418,19 +418,6 @@
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/412338/smart-piselli-3-x-400-g",
     "validoDal": null
    },
-   "lidl": {
-    "nome": "FINDUS Piselli novelli",
-    "marca": "FINDUS",
-    "prezzo": 3.39,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": null,
-    "unita": null,
-    "prezzoUnitario": null,
-    "url": "https://www.lidl.it/p/findus-piselli-novelli/p11149178",
-    "validoDal": "2026-11-01"
-   },
    "conad": {
     "nome": "Stima su prodotti simili",
     "marca": null,
@@ -475,28 +462,28 @@
   },
   "avocado": {
    "esselunga": {
-    "nome": "Avocado Hass confezionato 550 g",
-    "marca": null,
-    "prezzo": 3.48,
-    "prezzoPieno": 4.35,
-    "inOfferta": true,
-    "sconto": 20,
-    "quantita": 0.5498,
+    "nome": "Esselunga Natura Matura avocado Hass confezionato",
+    "marca": "Esselunga",
+    "prezzo": 7.98,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 1.0,
     "unita": "kg",
-    "prezzoUnitario": 6.33,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/761121/avocado-hass-confezionato-550-g",
+    "prezzoUnitario": 7.98,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/761110/esselunga-natura-matura-avocado-hass-confezionato",
     "validoDal": null
    },
    "conad": {
     "nome": "Stima su prodotti simili",
     "marca": null,
-    "prezzo": 3.48,
+    "prezzo": 7.98,
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.5498,
+    "quantita": 1.0,
     "unita": "kg",
-    "prezzoUnitario": 6.33,
+    "prezzoUnitario": 7.98,
     "url": null,
     "stima": true
    }
@@ -539,7 +526,7 @@
     "sconto": null,
     "quantita": 0.015,
     "unita": "kg",
-    "prezzoUnitario": 65.34,
+    "prezzoUnitario": 65.33,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/763569/esselunga-prezzemolo-confezionato-15-g",
     "validoDal": null
    },
@@ -552,7 +539,7 @@
     "sconto": null,
     "quantita": 0.015,
     "unita": "kg",
-    "prezzoUnitario": 65.34,
+    "prezzoUnitario": 65.33,
     "url": null,
     "stima": true
    }
@@ -572,17 +559,17 @@
     "validoDal": null
    },
    "lidl": {
-    "nome": "Deluxe Pesto al tonno con pistacchi e limone",
-    "marca": "Deluxe",
-    "prezzo": 1.99,
+    "nome": "BAULI Pandoro Limoncè",
+    "marca": "BAULI",
+    "prezzo": 6.99,
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.1901,
+    "quantita": 0.75,
     "unita": "kg",
-    "prezzoUnitario": 10.47,
-    "url": "https://www.lidl.it/p/deluxe-pesto-al-tonno-con-pistacchi-e-limone/p11147611",
-    "validoDal": "2026-11-04"
+    "prezzoUnitario": 9.32,
+    "url": "https://www.lidl.it/p/bauli-pandoro-limonce/p11145366",
+    "validoDal": "2026-11-18"
    },
    "conad": {
     "nome": "Stima su prodotti simili",
@@ -639,19 +626,6 @@
     "prezzoUnitario": 1.38,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/761349/mele-kanzi-confezionate",
     "validoDal": null
-   },
-   "lidl": {
-    "nome": "Deluxe Panettone con pesca, mela e pera candite",
-    "marca": "Deluxe",
-    "prezzo": 5.49,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.75,
-    "unita": "kg",
-    "prezzoUnitario": 7.32,
-    "url": "https://www.lidl.it/p/deluxe-panettone-con-pesca-mela-e-pera-candite/p11148374",
-    "validoDal": "2026-11-04"
    },
    "conad": {
     "nome": "Stima su prodotti simili",
@@ -733,7 +707,7 @@
     "unita": "pz",
     "prezzoUnitario": 0.21,
     "url": "https://www.lidl.it/p/maia-24-uova-fresche-medie/p11315779",
-    "validoDal": "2026-11-11"
+    "validoDal": "2027-01-20"
    },
    "conad": {
     "nome": "Stima su prodotti simili",
@@ -833,17 +807,17 @@
     "validoDal": null
    },
    "lidl": {
-    "nome": "YOMO Yogurt intero al malto, caffè, vaniglia e biscotto",
-    "marca": "YOMO",
-    "prezzo": 1.89,
+    "nome": "DELTA Yogurt greco autentico",
+    "marca": "DELTA",
+    "prezzo": 2.39,
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": null,
-    "unita": null,
-    "prezzoUnitario": null,
-    "url": "https://www.lidl.it/p/yomo-yogurt-intero-al-malto-caffe-vaniglia-e-biscotto/p11525947",
-    "validoDal": "2026-11-01"
+    "quantita": 0.5,
+    "unita": "kg",
+    "prezzoUnitario": 4.78,
+    "url": "https://www.lidl.it/p/delta-yogurt-greco-autentico/p11145926",
+    "validoDal": "2026-11-22"
    },
    "conad": {
     "nome": "Stima su prodotti simili",
@@ -930,17 +904,17 @@
     "validoDal": null
    },
    "lidl": {
-    "nome": "GRANAROLO Mozzarella",
-    "marca": "GRANAROLO",
-    "prezzo": 1.89,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.3,
+    "nome": "Italiamo Trecce di mozzarella",
+    "marca": "Italiamo",
+    "prezzo": 1.59,
+    "prezzoPieno": 1.99,
+    "inOfferta": true,
+    "sconto": 20,
+    "quantita": 0.2,
     "unita": "kg",
-    "prezzoUnitario": 6.3,
-    "url": "https://www.lidl.it/p/granarolo-mozzarella/p11149243",
-    "validoDal": "2026-11-01"
+    "prezzoUnitario": 7.95,
+    "url": "https://www.lidl.it/p/italiamo-trecce-di-mozzarella/p11031410",
+    "validoDal": "2027-01-13"
    },
    "conad": {
     "nome": "Stima su prodotti simili",
@@ -969,6 +943,19 @@
     "prezzoUnitario": 3.09,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/721434/smart-ricotta-450-g",
     "validoDal": null
+   },
+   "lidl": {
+    "nome": "Deluxe Sugo con ricotta, tartufo e pepe nero",
+    "marca": "Deluxe",
+    "prezzo": 1.99,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.1901,
+    "unita": "kg",
+    "prezzoUnitario": 10.47,
+    "url": "https://www.lidl.it/p/deluxe-sugo-con-ricotta-tartufo-e-pepe-nero/p11146775",
+    "validoDal": "2026-11-18"
    },
    "conad": {
     "nome": "Stima su prodotti simili",
@@ -1027,17 +1014,17 @@
     "validoDal": null
    },
    "lidl": {
-    "nome": "- Tagliata di petto di pollo",
+    "nome": "- Sovracosce di pollo",
     "marca": "-",
-    "prezzo": 3.19,
-    "prezzoPieno": 3.99,
+    "prezzo": 3.69,
+    "prezzoPieno": 5.39,
     "inOfferta": true,
-    "sconto": 20,
-    "quantita": 0.3502,
+    "sconto": 32,
+    "quantita": 0.45,
     "unita": "kg",
-    "prezzoUnitario": 9.11,
-    "url": "https://www.lidl.it/p/tagliata-di-petto-di-pollo/p11143816",
-    "validoDal": "2026-11-11"
+    "prezzoUnitario": 8.2,
+    "url": "https://www.lidl.it/p/sovracosce-di-pollo/p11142592",
+    "validoDal": "2026-11-18"
    },
    "conad": {
     "nome": "Stima su prodotti simili",
@@ -1107,19 +1094,6 @@
     "prezzoUnitario": 6.99,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/709050/esselunga-suino-italiano-salsiccia",
     "validoDal": null
-   },
-   "lidl": {
-    "nome": "- Salsiccia di suino alla mantovana",
-    "marca": "-",
-    "prezzo": 1.99,
-    "prezzoPieno": 2.99,
-    "inOfferta": true,
-    "sconto": 33,
-    "quantita": 0.3002,
-    "unita": "kg",
-    "prezzoUnitario": 6.63,
-    "url": "https://www.lidl.it/p/salsiccia-di-suino-alla-mantovana/p11140011",
-    "validoDal": "2026-11-11"
    },
    "conad": {
     "nome": "Stima su prodotti simili",
@@ -1191,17 +1165,17 @@
     "validoDal": null
    },
    "lidl": {
-    "nome": "ROVAGNATI Prosciutto cotto alta qualità",
-    "marca": "ROVAGNATI",
-    "prezzo": 3.89,
+    "nome": "Dal Salumiere Prosciutto cotto alta qualità XXL",
+    "marca": "Dal Salumiere",
+    "prezzo": 2.49,
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.3199,
-    "unita": "kg",
-    "prezzoUnitario": 12.16,
-    "url": "https://www.lidl.it/p/rovagnati-prosciutto-cotto-alta-qualita/p11149209",
-    "validoDal": "2026-11-01"
+    "quantita": null,
+    "unita": null,
+    "prezzoUnitario": null,
+    "url": "https://www.lidl.it/p/dal-salumiere-prosciutto-cotto-alta-qualita-xxl/p11809701",
+    "validoDal": "2026-11-22"
    },
    "conad": {
     "nome": "Stima su prodotti simili",
@@ -1230,6 +1204,19 @@
     "prezzoUnitario": 2.55,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/772169/smart-wurstel-maxi-1000-g",
     "validoDal": null
+   },
+   "lidl": {
+    "nome": "Salumeo Würstel di pollo e tacchino",
+    "marca": "Salumeo",
+    "prezzo": 1.99,
+    "prezzoPieno": 2.59,
+    "inOfferta": true,
+    "sconto": 23,
+    "quantita": null,
+    "unita": null,
+    "prezzoUnitario": null,
+    "url": "https://www.lidl.it/p/salumeo-wurstel-di-pollo-e-tacchino/p11142679",
+    "validoDal": "2026-11-18"
    },
    "conad": {
     "nome": "Stima su prodotti simili",
@@ -1260,17 +1247,17 @@
     "validoDal": null
    },
    "lidl": {
-    "nome": "Deluxe Pesto al tonno con pistacchi e limone",
-    "marca": "Deluxe",
+    "nome": "Nixe Tonno a pinne gialle all'olio extra vergine di oliva",
+    "marca": "Nixe",
     "prezzo": 1.99,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.1901,
+    "prezzoPieno": 2.99,
+    "inOfferta": true,
+    "sconto": 33,
+    "quantita": 0.1949,
     "unita": "kg",
-    "prezzoUnitario": 10.47,
-    "url": "https://www.lidl.it/p/deluxe-pesto-al-tonno-con-pistacchi-e-limone/p11147611",
-    "validoDal": "2026-11-04"
+    "prezzoUnitario": 10.21,
+    "url": "https://www.lidl.it/p/nixe-tonno-a-pinne-gialle-all-olio-extra-vergine-di-oliva/p11006548",
+    "validoDal": "2026-11-18"
    },
    "conad": {
     "nome": "Stima su prodotti simili",
@@ -1294,24 +1281,11 @@
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.1499,
+    "quantita": 0.15,
     "unita": "kg",
-    "prezzoUnitario": 20.61,
+    "prezzoUnitario": 20.6,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/433424/smart-filetti-di-salmone-allolio-di-semi-di-girasole-150-g",
     "validoDal": null
-   },
-   "lidl": {
-    "nome": "Filetto di salmone",
-    "marca": null,
-    "prezzo": 2.19,
-    "prezzoPieno": 3.19,
-    "inOfferta": true,
-    "sconto": 31,
-    "quantita": 0.1,
-    "unita": "kg",
-    "prezzoUnitario": 21.9,
-    "url": "https://www.lidl.it/p/filetto-di-salmone/p11147891",
-    "validoDal": "2026-11-11"
    },
    "conad": {
     "nome": "Stima su prodotti simili",
@@ -1320,9 +1294,9 @@
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.1499,
+    "quantita": 0.15,
     "unita": "kg",
-    "prezzoUnitario": 20.61,
+    "prezzoUnitario": 20.6,
     "url": null,
     "stima": true
    }
@@ -1342,17 +1316,17 @@
     "validoDal": null
    },
    "lidl": {
-    "nome": "Deluxe Cocktail di mazzancolle tropicali",
+    "nome": "Deluxe Gamberi rossi argentini",
     "marca": "Deluxe",
-    "prezzo": 2.49,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.18,
+    "prezzo": 5.49,
+    "prezzoPieno": 6.99,
+    "inOfferta": true,
+    "sconto": 21,
+    "quantita": 0.3999,
     "unita": "kg",
-    "prezzoUnitario": 13.83,
-    "url": "https://www.lidl.it/p/deluxe-cocktail-di-mazzancolle-tropicali/p11140191",
-    "validoDal": "2026-11-11"
+    "prezzoUnitario": 13.73,
+    "url": "https://www.lidl.it/p/deluxe-gamberi-rossi-argentini/p11003530",
+    "validoDal": "2026-11-18"
    },
    "conad": {
     "nome": "Stima su prodotti simili",
@@ -1550,19 +1524,6 @@
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/201001/eridania-zucchero-bianco-1-kg",
     "validoDal": null
    },
-   "lidl": {
-    "nome": "Realforno Biscotti Fior di zucchero",
-    "marca": "Realforno",
-    "prezzo": 1.39,
-    "prezzoPieno": 1.99,
-    "inOfferta": true,
-    "sconto": 30,
-    "quantita": 0.6985,
-    "unita": "kg",
-    "prezzoUnitario": 1.99,
-    "url": "https://www.lidl.it/p/realforno-biscotti-fior-di-zucchero/p11143632",
-    "validoDal": "2026-12-22"
-   },
    "conad": {
     "nome": "Stima su prodotti simili",
     "marca": null,
@@ -1619,19 +1580,6 @@
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/411056/smart-passata-di-pomodoro-680-g",
     "validoDal": null
    },
-   "lidl": {
-    "nome": "MUTTI Polpa di pomodoro",
-    "marca": "MUTTI",
-    "prezzo": 1.35,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.9,
-    "unita": "kg",
-    "prezzoUnitario": 1.5,
-    "url": "https://www.lidl.it/p/mutti-polpa-di-pomodoro/p11146529",
-    "validoDal": "2026-11-01"
-   },
    "conad": {
     "nome": "Stima su prodotti simili",
     "marca": null,
@@ -1654,24 +1602,11 @@
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.7174,
+    "quantita": 0.7205,
     "unita": "kg",
-    "prezzoUnitario": 2.3,
+    "prezzoUnitario": 2.29,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/412334/smart-ceci-3-x-400-g",
     "validoDal": null
-   },
-   "lidl": {
-    "nome": "Deluxe Gnocchi di patate con ceci, semi di chia e curcuma",
-    "marca": "Deluxe",
-    "prezzo": 1.69,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.3995,
-    "unita": "kg",
-    "prezzoUnitario": 4.23,
-    "url": "https://www.lidl.it/p/deluxe-gnocchi-di-patate-con-ceci-semi-di-chia-e-curcuma/p11144374",
-    "validoDal": "2026-11-04"
    },
    "conad": {
     "nome": "Stima su prodotti simili",
@@ -1680,25 +1615,25 @@
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.7174,
+    "quantita": 0.7205,
     "unita": "kg",
-    "prezzoUnitario": 2.3,
+    "prezzoUnitario": 2.29,
     "url": null,
     "stima": true
    }
   },
   "fagioli": {
    "esselunga": {
-    "nome": "Smart Fagioli borlotti 3 x 400 g",
+    "nome": "Smart Fagioli cannellini 3 x 400 g",
     "marca": "Smart",
     "prezzo": 1.65,
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.7174,
+    "quantita": 0.7205,
     "unita": "kg",
-    "prezzoUnitario": 2.3,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/412336/smart-fagioli-borlotti-3-x-400-g",
+    "prezzoUnitario": 2.29,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/412335/smart-fagioli-cannellini-3-x-400-g",
     "validoDal": null
    },
    "conad": {
@@ -1708,9 +1643,9 @@
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.7174,
+    "quantita": 0.7205,
     "unita": "kg",
-    "prezzoUnitario": 2.3,
+    "prezzoUnitario": 2.29,
     "url": null,
     "stima": true
    }
@@ -1814,16 +1749,16 @@
     "validoDal": null
    },
    "lidl": {
-    "nome": "MARIBEL Miele",
-    "marca": "MARIBEL",
-    "prezzo": 3.99,
-    "prezzoPieno": 5.49,
-    "inOfferta": true,
-    "sconto": 27,
-    "quantita": 0.5,
+    "nome": "Favorina Torrone friabile alle mandorle e miele",
+    "marca": "Favorina",
+    "prezzo": 2.29,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.2,
     "unita": "kg",
-    "prezzoUnitario": 7.98,
-    "url": "https://www.lidl.it/p/maribel-miele/p11040821",
+    "prezzoUnitario": 11.45,
+    "url": "https://www.lidl.it/p/favorina-torrone-friabile-alle-mandorle-e-miele/p11662963",
     "validoDal": "2026-11-11"
    },
    "conad": {
@@ -1855,7 +1790,7 @@
     "validoDal": null
    },
    "lidl": {
-    "nome": "Favorina Torrone morbido alle mandorle tostate",
+    "nome": "Favorina Torrone tenero con mandorle e nocciole",
     "marca": "Favorina",
     "prezzo": 2.29,
     "prezzoPieno": null,
@@ -1864,8 +1799,8 @@
     "quantita": 0.2,
     "unita": "kg",
     "prezzoUnitario": 11.45,
-    "url": "https://www.lidl.it/p/favorina-torrone-morbido-alle-mandorle-tostate/p11662975",
-    "validoDal": "2026-11-11"
+    "url": "https://www.lidl.it/p/favorina-torrone-tenero-con-mandorle-e-nocciole/p11662147",
+    "validoDal": "2026-11-18"
    },
    "conad": {
     "nome": "Stima su prodotti simili",
@@ -1889,9 +1824,9 @@
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.4194,
+    "quantita": 0.4203,
     "unita": "kg",
-    "prezzoUnitario": 4.65,
+    "prezzoUnitario": 4.64,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/417031/smart-olive-in-salamoia-720-g",
     "validoDal": null
    },
@@ -1915,9 +1850,9 @@
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.4194,
+    "quantita": 0.4203,
     "unita": "kg",
-    "prezzoUnitario": 4.65,
+    "prezzoUnitario": 4.64,
     "url": null,
     "stima": true
    }
@@ -1964,19 +1899,6 @@
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/377447/barilla-sugo-arrabbiata-100-pomodoro-e-peperoncino-italiani-condimento-per-pasta-295g",
     "validoDal": null
    },
-   "lidl": {
-    "nome": "ERIDANOUS Peperoncini farciti",
-    "marca": "ERIDANOUS",
-    "prezzo": 2.49,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.15,
-    "unita": "kg",
-    "prezzoUnitario": 16.6,
-    "url": "https://www.lidl.it/p/eridanous-peperoncini-farciti/p11026548",
-    "validoDal": "2026-11-08"
-   },
    "conad": {
     "nome": "Stima su prodotti simili",
     "marca": null,
@@ -2001,7 +1923,7 @@
     "sconto": null,
     "quantita": 0.012,
     "unita": "kg",
-    "prezzoUnitario": 65.84,
+    "prezzoUnitario": 65.83,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/373577/smart-origano-foglie-12-g",
     "validoDal": null
    },
@@ -2014,7 +1936,7 @@
     "sconto": null,
     "quantita": 0.012,
     "unita": "kg",
-    "prezzoUnitario": 65.84,
+    "prezzoUnitario": 65.83,
     "url": null,
     "stima": true
    }
@@ -2198,19 +2120,6 @@
     "validoDal": null
    },
    {
-    "nome": "Barilla Pasta Penne Rigate n.73 1Kg",
-    "marca": "Barilla",
-    "prezzo": 0.92,
-    "prezzoPieno": 1.85,
-    "inOfferta": true,
-    "sconto": 50,
-    "quantita": 1.0,
-    "unita": "kg",
-    "prezzoUnitario": 0.92,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/114055/barilla-pasta-penne-rigate-n73-1kg",
-    "validoDal": null
-   },
-   {
     "nome": "Barilla Pasta Tortiglioni n.83 1Kg",
     "marca": "Barilla",
     "prezzo": 0.92,
@@ -2224,6 +2133,19 @@
     "validoDal": null
    },
    {
+    "nome": "Barilla Pasta Penne Rigate n.73 1Kg",
+    "marca": "Barilla",
+    "prezzo": 0.92,
+    "prezzoPieno": 1.85,
+    "inOfferta": true,
+    "sconto": 50,
+    "quantita": 1.0,
+    "unita": "kg",
+    "prezzoUnitario": 0.92,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/114055/barilla-pasta-penne-rigate-n73-1kg",
+    "validoDal": null
+   },
+   {
     "nome": "Barilla Pasta Pennette Rigate n.72 1Kg",
     "marca": "Barilla",
     "prezzo": 0.92,
@@ -2234,19 +2156,6 @@
     "unita": "kg",
     "prezzoUnitario": 0.92,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/114059/barilla-pasta-pennette-rigate-n72-1kg",
-    "validoDal": null
-   },
-   {
-    "nome": "Fantolino Uovo Circolare 4 Uova Fresche da Allevamento a Terra 100% Italiane 220 g",
-    "marca": "Fantolino",
-    "prezzo": 0.99,
-    "prezzoPieno": 1.99,
-    "inOfferta": true,
-    "sconto": 50,
-    "quantita": 3.96,
-    "unita": "pz",
-    "prezzoUnitario": 0.25,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/331080/fantolino-uovo-circolare-4-uova-fresche-da-allevamento-a-terra-100-italiane-220-g",
     "validoDal": null
    },
    {
@@ -2289,19 +2198,6 @@
     "validoDal": null
    },
    {
-    "nome": "Aia Pastagialla 6 Uova Fresche Medie da allevamento a Terra",
-    "marca": "Aia",
-    "prezzo": 1.24,
-    "prezzoPieno": 2.49,
-    "inOfferta": true,
-    "sconto": 50,
-    "quantita": 5.9048,
-    "unita": "pz",
-    "prezzoUnitario": 0.21,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/331035/aia-pastagialla-6-uova-fresche-medie-da-allevamento-a-terra",
-    "validoDal": null
-   },
-   {
     "nome": "Matt Avena Extra Gusto Bio 1 L",
     "marca": "Matt",
     "prezzo": 1.39,
@@ -2315,16 +2211,16 @@
     "validoDal": null
    },
    {
-    "nome": "Findus le Zuppe del Casale Pasta & Fagioli 500 g",
-    "marca": "Findus",
-    "prezzo": 1.84,
-    "prezzoPieno": 3.69,
+    "nome": "Riso Scotti Gran Rosso Integrale 10' 500 g",
+    "marca": "Riso Scotti",
+    "prezzo": 1.74,
+    "prezzoPieno": 3.49,
     "inOfferta": true,
     "sconto": 50,
     "quantita": 0.5,
     "unita": "kg",
-    "prezzoUnitario": 3.68,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/602544/findus-le-zuppe-del-casale-pasta-fagioli-500-g",
+    "prezzoUnitario": 3.48,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/107088/riso-scotti-gran-rosso-integrale-10-500-g",
     "validoDal": null
    },
    {
@@ -2351,6 +2247,19 @@
     "unita": "kg",
     "prezzoUnitario": 3.68,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/602547/findus-le-zuppe-del-casale-farro-e-ceci-500-g",
+    "validoDal": null
+   },
+   {
+    "nome": "Findus le Zuppe del Casale Pasta & Fagioli 500 g",
+    "marca": "Findus",
+    "prezzo": 1.84,
+    "prezzoPieno": 3.69,
+    "inOfferta": true,
+    "sconto": 50,
+    "quantita": 0.5,
+    "unita": "kg",
+    "prezzoUnitario": 3.68,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/602544/findus-le-zuppe-del-casale-pasta-fagioli-500-g",
     "validoDal": null
    },
    {
@@ -2432,16 +2341,16 @@
     "validoDal": null
    },
    {
-    "nome": "Riso Scotti Gran Selezione Arborio 850 g",
-    "marca": "Riso Scotti",
-    "prezzo": 2.19,
-    "prezzoPieno": 4.39,
+    "nome": "Le Stagioni d'Italia 100% Riso Italiano per Risotti 1 Kg",
+    "marca": "Le Stagioni d'Italia",
+    "prezzo": 2.14,
+    "prezzoPieno": 4.29,
     "inOfferta": true,
     "sconto": 50,
-    "quantita": 0.8488,
+    "quantita": 1.0,
     "unita": "kg",
-    "prezzoUnitario": 2.58,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/107055/riso-scotti-gran-selezione-arborio-850-g",
+    "prezzoUnitario": 2.14,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/107011/le-stagioni-ditalia-100-riso-italiano-per-risotti-1-kg",
     "validoDal": null
    },
    {
@@ -2455,6 +2364,19 @@
     "unita": "kg",
     "prezzoUnitario": 4.38,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/107066/riso-scotti-selezione-speciale-basmati-profumato-500-g",
+    "validoDal": null
+   },
+   {
+    "nome": "Riso Scotti Gran Selezione Arborio 850 g",
+    "marca": "Riso Scotti",
+    "prezzo": 2.19,
+    "prezzoPieno": 4.39,
+    "inOfferta": true,
+    "sconto": 50,
+    "quantita": 0.8488,
+    "unita": "kg",
+    "prezzoUnitario": 2.58,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/107055/riso-scotti-gran-selezione-arborio-850-g",
     "validoDal": null
    },
    {
@@ -2484,29 +2406,29 @@
     "validoDal": null
    },
    {
-    "nome": "Amadori Qualità 10+ Fesa di Tacchino Cotta al Forno 2 x 100 g",
-    "marca": "Amadori",
-    "prezzo": 2.99,
-    "prezzoPieno": 5.98,
+    "nome": "Negroni Stinco di Prosciutto Arrosto alle Erbette 600 g",
+    "marca": "Negroni",
+    "prezzo": 3.99,
+    "prezzoPieno": 7.98,
     "inOfferta": true,
     "sconto": 50,
-    "quantita": 0.2,
+    "quantita": 0.6,
     "unita": "kg",
-    "prezzoUnitario": 14.95,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/770214/amadori-qualita-10-fesa-di-tacchino-cotta-al-forno-2-x-100-g",
+    "prezzoUnitario": 6.65,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/775361/negroni-stinco-di-prosciutto-arrosto-alle-erbette-600-g",
     "validoDal": null
    },
    {
-    "nome": "Negroni mortadella Bologna IGP 2 x 100 g",
+    "nome": "Negroni Roasted Pork Arrosto alle Erbe 350 g",
     "marca": "Negroni",
-    "prezzo": 2.99,
-    "prezzoPieno": 5.98,
+    "prezzo": 3.99,
+    "prezzoPieno": 7.99,
     "inOfferta": true,
     "sconto": 50,
-    "quantita": 0.2,
+    "quantita": 0.35,
     "unita": "kg",
-    "prezzoUnitario": 14.95,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/770374/negroni-mortadella-bologna-igp-2-x-100-g",
+    "prezzoUnitario": 11.4,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/775381/negroni-roasted-pork-arrosto-alle-erbe-350-g",
     "validoDal": null
    },
    {
@@ -2523,42 +2445,16 @@
     "validoDal": null
    },
    {
-    "nome": "Citterio Tagliofresco Grangusto Prosciutto Cotto di Alta Qualità 2 x 110 g",
-    "marca": "Citterio",
-    "prezzo": 3.99,
-    "prezzoPieno": 7.98,
-    "inOfferta": true,
-    "sconto": 50,
-    "quantita": 0.22,
-    "unita": "kg",
-    "prezzoUnitario": 18.14,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/770657/citterio-tagliofresco-grangusto-prosciutto-cotto-di-alta-qualita-2-x-110-g",
-    "validoDal": null
-   },
-   {
     "nome": "Harbour by MOWI Salmone Affumicato Norvegese 150 g",
     "marca": "Harbour by MOWI",
     "prezzo": 3.99,
     "prezzoPieno": 7.98,
     "inOfferta": true,
     "sconto": 50,
-    "quantita": 0.1499,
+    "quantita": 0.15,
     "unita": "kg",
-    "prezzoUnitario": 26.61,
+    "prezzoUnitario": 26.6,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/321048/harbour-by-mowi-salmone-affumicato-norvegese-150-g",
-    "validoDal": null
-   },
-   {
-    "nome": "The Icelander Salmone Norvegese Affumicato con Legno di Faggio 150 g",
-    "marca": "The Icelander",
-    "prezzo": 3.99,
-    "prezzoPieno": 7.98,
-    "inOfferta": true,
-    "sconto": 50,
-    "quantita": 0.1499,
-    "unita": "kg",
-    "prezzoUnitario": 26.61,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/321025/the-icelander-salmone-norvegese-affumicato-con-legno-di-faggio-150-g",
     "validoDal": null
    },
    {
@@ -2633,23 +2529,10 @@
     "prezzoPieno": 9.98,
     "inOfferta": true,
     "sconto": 50,
-    "quantita": 0.3898,
+    "quantita": 0.3901,
     "unita": "kg",
-    "prezzoUnitario": 12.8,
+    "prezzoUnitario": 12.79,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/431051/rizzoli-tonno-allolio-di-oliva-6-x-65-g",
-    "validoDal": null
-   },
-   {
-    "nome": "Aia BonRoll 30 Anni Ripieno con Spinaci 0,680 kg",
-    "marca": "Aia",
-    "prezzo": 5.79,
-    "prezzoPieno": 11.59,
-    "inOfferta": true,
-    "sconto": 50,
-    "quantita": 0.6796,
-    "unita": "kg",
-    "prezzoUnitario": 8.52,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/708873/aia-bonroll-30-anni-ripieno-con-spinaci-0680-kg",
     "validoDal": null
    },
    {
@@ -2659,23 +2542,23 @@
     "prezzoPieno": 11.59,
     "inOfferta": true,
     "sconto": 50,
-    "quantita": 0.6796,
+    "quantita": 0.6804,
     "unita": "kg",
-    "prezzoUnitario": 8.52,
+    "prezzoUnitario": 8.51,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/708872/aia-bonroll-classico-0680-kg",
     "validoDal": null
    },
    {
-    "nome": "Rio mare Tonno all'Olio di Oliva Pescato a Canna* 8 x 80 g",
-    "marca": "Rio Mare",
-    "prezzo": 8.99,
-    "prezzoPieno": 17.98,
+    "nome": "Aia BonRoll 30 Anni Ripieno con Spinaci 0,680 kg",
+    "marca": "Aia",
+    "prezzo": 5.79,
+    "prezzoPieno": 11.59,
     "inOfferta": true,
     "sconto": 50,
-    "quantita": 0.6399,
+    "quantita": 0.6804,
     "unita": "kg",
-    "prezzoUnitario": 14.05,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/431042/rio-mare-tonno-allolio-di-oliva-pescato-a-canna-8-x-80-g",
+    "prezzoUnitario": 8.51,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/708873/aia-bonroll-30-anni-ripieno-con-spinaci-0680-kg",
     "validoDal": null
    },
    {
@@ -2715,19 +2598,6 @@
     "unita": "kg",
     "prezzoUnitario": 7.62,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/312003/nesquik-snack-cacao-5x26g",
-    "validoDal": null
-   },
-   {
-    "nome": "Patate dolci",
-    "marca": null,
-    "prezzo": 1.68,
-    "prezzoPieno": 2.98,
-    "inOfferta": true,
-    "sconto": 44,
-    "quantita": 1.0,
-    "unita": "kg",
-    "prezzoUnitario": 1.68,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/763583/patate-dolci",
     "validoDal": null
    },
    {
@@ -2776,9 +2646,9 @@
     "prezzoPieno": 2.79,
     "inOfferta": true,
     "sconto": 43,
-    "quantita": 0.1499,
+    "quantita": 0.15,
     "unita": "kg",
-    "prezzoUnitario": 10.61,
+    "prezzoUnitario": 10.6,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/721091/leerdammer-original-150-g",
     "validoDal": null
    },
@@ -2861,19 +2731,6 @@
     "validoDal": null
    },
    {
-    "nome": "La Molisana 1 Spaghetto Quadrato Integrale 500 g",
-    "marca": "La Molisana",
-    "prezzo": 0.99,
-    "prezzoPieno": 1.69,
-    "inOfferta": true,
-    "sconto": 41,
-    "quantita": 0.5,
-    "unita": "kg",
-    "prezzoUnitario": 1.98,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/114601/la-molisana-1-spaghetto-quadrato-integrale-500-g",
-    "validoDal": null
-   },
-   {
     "nome": "La Molisana integrale 20 Penne Rigate 500 g",
     "marca": "La Molisana",
     "prezzo": 0.99,
@@ -2887,7 +2744,7 @@
     "validoDal": null
    },
    {
-    "nome": "La Molisana integrale 19 Mezze Penne Rigate 500 g",
+    "nome": "La Molisana 1 Spaghetto Quadrato Integrale 500 g",
     "marca": "La Molisana",
     "prezzo": 0.99,
     "prezzoPieno": 1.69,
@@ -2896,7 +2753,7 @@
     "quantita": 0.5,
     "unita": "kg",
     "prezzoUnitario": 1.98,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/114605/la-molisana-integrale-19-mezze-penne-rigate-500-g",
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/114601/la-molisana-1-spaghetto-quadrato-integrale-500-g",
     "validoDal": null
    },
    {
@@ -2923,6 +2780,19 @@
     "unita": "kg",
     "prezzoUnitario": 1.98,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/114602/la-molisana-integrale-73-radiatori-500-g",
+    "validoDal": null
+   },
+   {
+    "nome": "La Molisana integrale 19 Mezze Penne Rigate 500 g",
+    "marca": "La Molisana",
+    "prezzo": 0.99,
+    "prezzoPieno": 1.69,
+    "inOfferta": true,
+    "sconto": 41,
+    "quantita": 0.5,
+    "unita": "kg",
+    "prezzoUnitario": 1.98,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/114605/la-molisana-integrale-19-mezze-penne-rigate-500-g",
     "validoDal": null
    },
    {
@@ -2965,7 +2835,7 @@
     "validoDal": null
    },
    {
-    "nome": "Barilla Al Bronzo Pasta Spaghettoni 500g",
+    "nome": "Barilla Al Bronzo Pasta Fusilli 500g",
     "marca": "Barilla",
     "prezzo": 0.77,
     "prezzoPieno": 1.29,
@@ -2974,20 +2844,7 @@
     "quantita": 0.5,
     "unita": "kg",
     "prezzoUnitario": 1.54,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/114348/barilla-al-bronzo-pasta-spaghettoni-500g",
-    "validoDal": null
-   },
-   {
-    "nome": "Barilla Al Bronzo Pasta Linguine 500g",
-    "marca": "Barilla",
-    "prezzo": 0.77,
-    "prezzoPieno": 1.29,
-    "inOfferta": true,
-    "sconto": 40,
-    "quantita": 0.5,
-    "unita": "kg",
-    "prezzoUnitario": 1.54,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/114347/barilla-al-bronzo-pasta-linguine-500g",
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/114343/barilla-al-bronzo-pasta-fusilli-500g",
     "validoDal": null
    },
    {
@@ -3004,7 +2861,7 @@
     "validoDal": null
    },
    {
-    "nome": "Barilla Al Bronzo Pasta Fusilli 500g",
+    "nome": "Barilla Al Bronzo Pasta Spaghettoni 500g",
     "marca": "Barilla",
     "prezzo": 0.77,
     "prezzoPieno": 1.29,
@@ -3013,20 +2870,7 @@
     "quantita": 0.5,
     "unita": "kg",
     "prezzoUnitario": 1.54,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/114343/barilla-al-bronzo-pasta-fusilli-500g",
-    "validoDal": null
-   },
-   {
-    "nome": "Barilla Al Bronzo Pasta Mezze Penne Rigate 500g",
-    "marca": "Barilla",
-    "prezzo": 0.77,
-    "prezzoPieno": 1.29,
-    "inOfferta": true,
-    "sconto": 40,
-    "quantita": 0.5,
-    "unita": "kg",
-    "prezzoUnitario": 1.54,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/114346/barilla-al-bronzo-pasta-mezze-penne-rigate-500g",
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/114348/barilla-al-bronzo-pasta-spaghettoni-500g",
     "validoDal": null
    },
    {
@@ -3040,6 +2884,32 @@
     "unita": "kg",
     "prezzoUnitario": 1.54,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/114350/barilla-al-bronzo-pasta-mezzi-rigatoni-500g",
+    "validoDal": null
+   },
+   {
+    "nome": "Barilla Al Bronzo Pasta Linguine 500g",
+    "marca": "Barilla",
+    "prezzo": 0.77,
+    "prezzoPieno": 1.29,
+    "inOfferta": true,
+    "sconto": 40,
+    "quantita": 0.5,
+    "unita": "kg",
+    "prezzoUnitario": 1.54,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/114347/barilla-al-bronzo-pasta-linguine-500g",
+    "validoDal": null
+   },
+   {
+    "nome": "Barilla Al Bronzo Pasta Mezze Penne Rigate 500g",
+    "marca": "Barilla",
+    "prezzo": 0.77,
+    "prezzoPieno": 1.29,
+    "inOfferta": true,
+    "sconto": 40,
+    "quantita": 0.5,
+    "unita": "kg",
+    "prezzoUnitario": 1.54,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/114346/barilla-al-bronzo-pasta-mezze-penne-rigate-500g",
     "validoDal": null
    },
    {
@@ -3108,28 +2978,15 @@
     "validoDal": null
    },
    {
-    "nome": "Alfano Nocciole Jumbo in Guscio 250 g",
-    "marca": "Alfano",
-    "prezzo": 1.49,
-    "prezzoPieno": 2.49,
-    "inOfferta": true,
-    "sconto": 40,
-    "quantita": 0.25,
-    "unita": "kg",
-    "prezzoUnitario": 5.96,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/491110/alfano-nocciole-jumbo-in-guscio-250-g",
-    "validoDal": null
-   },
-   {
     "nome": "Barilla Pesto alla Genovese Senza Aglio 190 g",
     "marca": "Barilla",
     "prezzo": 1.49,
     "prezzoPieno": 2.49,
     "inOfferta": true,
     "sconto": 40,
-    "quantita": 0.1898,
+    "quantita": 0.1901,
     "unita": "kg",
-    "prezzoUnitario": 7.85,
+    "prezzoUnitario": 7.84,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/377426/barilla-pesto-alla-genovese-senza-aglio-190-g",
     "validoDal": null
    },
@@ -3140,9 +2997,9 @@
     "prezzoPieno": 2.49,
     "inOfferta": true,
     "sconto": 40,
-    "quantita": 0.1898,
+    "quantita": 0.1901,
     "unita": "kg",
-    "prezzoUnitario": 7.85,
+    "prezzoUnitario": 7.84,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/377425/barilla-pesto-alla-genovese-190-g",
     "validoDal": null
    },
@@ -3166,9 +3023,9 @@
     "prezzoPieno": 2.49,
     "inOfferta": true,
     "sconto": 40,
-    "quantita": 0.1898,
+    "quantita": 0.1901,
     "unita": "kg",
-    "prezzoUnitario": 7.85,
+    "prezzoUnitario": 7.84,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/377428/barilla-pesto-ricotta-e-noci-condimento-e-sugo-per-pasta-190-g",
     "validoDal": null
    },
@@ -3179,23 +3036,10 @@
     "prezzoPieno": 2.49,
     "inOfferta": true,
     "sconto": 40,
-    "quantita": 0.1898,
+    "quantita": 0.1901,
     "unita": "kg",
-    "prezzoUnitario": 7.85,
+    "prezzoUnitario": 7.84,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/377444/barilla-pesto-calabrese-peperoni-e-peperoncini-condimento-e-sugo-per-pasta-190-g",
-    "validoDal": null
-   },
-   {
-    "nome": "Barilla Pesto Genovese Vegan Condimento e Sugo per Pasta 195 g",
-    "marca": "Barilla",
-    "prezzo": 1.49,
-    "prezzoPieno": 2.49,
-    "inOfferta": true,
-    "sconto": 40,
-    "quantita": 0.1948,
-    "unita": "kg",
-    "prezzoUnitario": 7.65,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/377209/barilla-pesto-genovese-vegan-condimento-e-sugo-per-pasta-195-g",
     "validoDal": null
    },
    {
@@ -3205,10 +3049,23 @@
     "prezzoPieno": 2.49,
     "inOfferta": true,
     "sconto": 40,
-    "quantita": 0.1898,
+    "quantita": 0.1901,
     "unita": "kg",
-    "prezzoUnitario": 7.85,
+    "prezzoUnitario": 7.84,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/377427/barilla-pesto-basilico-e-rucola-condimento-e-sugo-per-pasta-190-g",
+    "validoDal": null
+   },
+   {
+    "nome": "Barilla Pesto Genovese Vegan Condimento e Sugo per Pasta 195 g",
+    "marca": "Barilla",
+    "prezzo": 1.49,
+    "prezzoPieno": 2.49,
+    "inOfferta": true,
+    "sconto": 40,
+    "quantita": 0.195,
+    "unita": "kg",
+    "prezzoUnitario": 7.64,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/377209/barilla-pesto-genovese-vegan-condimento-e-sugo-per-pasta-195-g",
     "validoDal": null
    },
    {
@@ -3238,29 +3095,16 @@
     "validoDal": null
    },
    {
-    "nome": "Esselunga Mezzelune ripieno al salmone 250 g",
-    "marca": "Esselunga",
-    "prezzo": 1.61,
-    "prezzoPieno": 2.69,
+    "nome": "Olive Nere Condite 2 x 125 g",
+    "marca": "Sades Olive",
+    "prezzo": 1.58,
+    "prezzoPieno": 2.64,
     "inOfferta": true,
     "sconto": 40,
     "quantita": 0.25,
     "unita": "kg",
-    "prezzoUnitario": 6.44,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/113705/esselunga-mezzelune-ripieno-al-salmone-250-g",
-    "validoDal": null
-   },
-   {
-    "nome": "Riso Gallo Bontà Pronte Base Per Pokè Riso Basmati con Rosso e Nero 220 g",
-    "marca": "Riso Gallo",
-    "prezzo": 1.61,
-    "prezzoPieno": 2.69,
-    "inOfferta": true,
-    "sconto": 40,
-    "quantita": 0.2199,
-    "unita": "kg",
-    "prezzoUnitario": 7.32,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/107038/riso-gallo-bonta-pronte-base-per-poke-riso-basmati-con-rosso-e-nero-220-g",
+    "prezzoUnitario": 6.32,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/755566/olive-nere-condite-2-x-125-g",
     "validoDal": null
    },
    {
@@ -3335,9 +3179,9 @@
     "prezzoPieno": 2.91,
     "inOfferta": true,
     "sconto": 40,
-    "quantita": 0.1299,
+    "quantita": 0.13,
     "unita": "kg",
-    "prezzoUnitario": 13.39,
+    "prezzoUnitario": 13.38,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/118071/giovanni-rana-pesto-di-basilico-e-scorza-di-limone-pesto-fresco-130-g",
     "validoDal": null
    },
@@ -3374,9 +3218,9 @@
     "prezzoPieno": 2.99,
     "inOfferta": true,
     "sconto": 40,
-    "quantita": 0.3496,
+    "quantita": 0.3503,
     "unita": "kg",
-    "prezzoUnitario": 5.12,
+    "prezzoUnitario": 5.11,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/113002/bocon-i-belli-di-nonna-spatzle-350-g",
     "validoDal": null
    },
@@ -3394,19 +3238,6 @@
     "validoDal": null
    },
    {
-    "nome": "Riso Scotti Basmati Integrale 230 g",
-    "marca": "Riso Scotti",
-    "prezzo": 1.91,
-    "prezzoPieno": 3.19,
-    "inOfferta": true,
-    "sconto": 40,
-    "quantita": 0.2298,
-    "unita": "kg",
-    "prezzoUnitario": 8.31,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/107065/riso-scotti-basmati-integrale-230-g",
-    "validoDal": null
-   },
-   {
     "nome": "Nesti Champignons alla Campagnola all'Olio di Semi di Girasole 280 g",
     "marca": "Nesti",
     "prezzo": 1.97,
@@ -3420,16 +3251,16 @@
     "validoDal": null
    },
    {
-    "nome": "Giovanni Rana Sugo alla Bolognese Sugo Fresco 225 g",
-    "marca": "Giovanni Rana",
-    "prezzo": 2.07,
-    "prezzoPieno": 3.45,
+    "nome": "Esselunga Bio clementine biologiche cassetta",
+    "marca": null,
+    "prezzo": 1.98,
+    "prezzoPieno": 3.3,
     "inOfferta": true,
     "sconto": 40,
-    "quantita": 0.2248,
+    "quantita": 1.0,
     "unita": "kg",
-    "prezzoUnitario": 9.21,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/118047/giovanni-rana-sugo-alla-bolognese-sugo-fresco-225-g",
+    "prezzoUnitario": 1.98,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/751044/esselunga-bio-clementine-biologiche-cassetta",
     "validoDal": null
    },
    {
@@ -3446,15 +3277,28 @@
     "validoDal": null
    },
    {
+    "nome": "Giovanni Rana Sugo alla Bolognese Sugo Fresco 225 g",
+    "marca": "Giovanni Rana",
+    "prezzo": 2.07,
+    "prezzoPieno": 3.45,
+    "inOfferta": true,
+    "sconto": 40,
+    "quantita": 0.225,
+    "unita": "kg",
+    "prezzoUnitario": 9.2,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/118047/giovanni-rana-sugo-alla-bolognese-sugo-fresco-225-g",
+    "validoDal": null
+   },
+   {
     "nome": "Giovanni Rana Sugo alla Norma Sugo Fresco 225 g",
     "marca": "Giovanni Rana",
     "prezzo": 2.07,
     "prezzoPieno": 3.45,
     "inOfferta": true,
     "sconto": 40,
-    "quantita": 0.2248,
+    "quantita": 0.225,
     "unita": "kg",
-    "prezzoUnitario": 9.21,
+    "prezzoUnitario": 9.2,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/118060/giovanni-rana-sugo-alla-norma-sugo-fresco-225-g",
     "validoDal": null
    },
@@ -3465,9 +3309,9 @@
     "prezzoPieno": 3.45,
     "inOfferta": true,
     "sconto": 40,
-    "quantita": 0.1499,
+    "quantita": 0.15,
     "unita": "kg",
-    "prezzoUnitario": 13.81,
+    "prezzoUnitario": 13.8,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/118087/giovanni-rana-sugo-con-parmigiano-reggiano-150-g",
     "validoDal": null
    },
@@ -3478,9 +3322,9 @@
     "prezzoPieno": 3.45,
     "inOfferta": true,
     "sconto": 40,
-    "quantita": 0.1499,
+    "quantita": 0.15,
     "unita": "kg",
-    "prezzoUnitario": 13.81,
+    "prezzoUnitario": 13.8,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/118084/giovanni-rana-cacio-e-pepe-150-g",
     "validoDal": null
    },
@@ -3504,9 +3348,9 @@
     "prezzoPieno": 3.79,
     "inOfferta": true,
     "sconto": 40,
-    "quantita": 0.4495,
+    "quantita": 0.4504,
     "unita": "kg",
-    "prezzoUnitario": 5.05,
+    "prezzoUnitario": 5.04,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/602043/campi-reali-le-verdurissime-cime-di-rapa-gia-tagliate-surgelate-450-g",
     "validoDal": null
    },
@@ -3641,19 +3485,6 @@
     "validoDal": null
    },
    {
-    "nome": "Giovanni Rana Oro Rosso Crema al Parmigiano Reggiano e Tartufo Nero 150 g",
-    "marca": "Giovanni Rana",
-    "prezzo": 2.57,
-    "prezzoPieno": 4.29,
-    "inOfferta": true,
-    "sconto": 40,
-    "quantita": 0.1499,
-    "unita": "kg",
-    "prezzoUnitario": 17.14,
-    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/118044/giovanni-rana-oro-rosso-crema-al-parmigiano-reggiano-e-tartufo-nero-150-g",
-    "validoDal": null
-   },
-   {
     "nome": "Giovanni Rana Oro Rosso Sugo con Gamberi 180 g",
     "marca": "Giovanni Rana",
     "prezzo": 2.57,
@@ -3665,61 +3496,191 @@
     "prezzoUnitario": 14.28,
     "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/118043/giovanni-rana-oro-rosso-sugo-con-gamberi-180-g",
     "validoDal": null
+   },
+   {
+    "nome": "Giovanni Rana Oro Rosso Crema al Parmigiano Reggiano e Tartufo Nero 150 g",
+    "marca": "Giovanni Rana",
+    "prezzo": 2.57,
+    "prezzoPieno": 4.29,
+    "inOfferta": true,
+    "sconto": 40,
+    "quantita": 0.15,
+    "unita": "kg",
+    "prezzoUnitario": 17.13,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/118044/giovanni-rana-oro-rosso-crema-al-parmigiano-reggiano-e-tartufo-nero-150-g",
+    "validoDal": null
+   },
+   {
+    "nome": "Riso Scotti Basmati e Lenticchie Decorticate Protein 500 g",
+    "marca": "Riso Scotti",
+    "prezzo": 2.63,
+    "prezzoPieno": 4.39,
+    "inOfferta": true,
+    "sconto": 40,
+    "quantita": 0.5,
+    "unita": "kg",
+    "prezzoUnitario": 5.26,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/107075/riso-scotti-basmati-e-lenticchie-decorticate-protein-500-g",
+    "validoDal": null
+   },
+   {
+    "nome": "Esselunga Clementine 2 kg",
+    "marca": "Esselunga",
+    "prezzo": 2.7,
+    "prezzoPieno": 4.5,
+    "inOfferta": true,
+    "sconto": 40,
+    "quantita": 2.0,
+    "unita": "kg",
+    "prezzoUnitario": 1.35,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/761188/esselunga-clementine-2-kg",
+    "validoDal": null
+   },
+   {
+    "nome": "Esselunga Top Tortelli ricotta di pecora e spinaci 500 g",
+    "marca": "Esselunga",
+    "prezzo": 2.79,
+    "prezzoPieno": 4.65,
+    "inOfferta": true,
+    "sconto": 40,
+    "quantita": 0.5,
+    "unita": "kg",
+    "prezzoUnitario": 5.58,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/113738/esselunga-top-tortelli-ricotta-di-pecora-e-spinaci-500-g",
+    "validoDal": null
+   },
+   {
+    "nome": "Esselunga Bio kiwi biologici cassetta",
+    "marca": "Esselunga",
+    "prezzo": 2.98,
+    "prezzoPieno": 4.97,
+    "inOfferta": true,
+    "sconto": 40,
+    "quantita": 1.0,
+    "unita": "kg",
+    "prezzoUnitario": 2.98,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/751082/esselunga-bio-kiwi-biologici-cassetta",
+    "validoDal": null
+   },
+   {
+    "nome": "Esselunga Svizzere classiche di vitello 250 g",
+    "marca": "Esselunga",
+    "prezzo": 3.49,
+    "prezzoPieno": 5.82,
+    "inOfferta": true,
+    "sconto": 40,
+    "quantita": 0.25,
+    "unita": "kg",
+    "prezzoUnitario": 13.96,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/714845/esselunga-svizzere-classiche-di-vitello-250-g",
+    "validoDal": null
+   },
+   {
+    "nome": "Angelo Parodi Trancio di Tonno in Olio d'Oliva 200 g",
+    "marca": "Angelo Parodi",
+    "prezzo": 3.58,
+    "prezzoPieno": 5.98,
+    "inOfferta": true,
+    "sconto": 40,
+    "quantita": 0.2,
+    "unita": "kg",
+    "prezzoUnitario": 17.9,
+    "url": "https://spesaonline.esselunga.it/commerce/nav/supermercato/store/prodotto/431217/angelo-parodi-trancio-di-tonno-in-olio-doliva-200-g",
+    "validoDal": null
    }
   ],
   "coop": [],
   "lidl": [
    {
-    "nome": "MILBONA Formaggio grattugiato",
-    "marca": "MILBONA",
-    "prezzo": 1.49,
-    "prezzoPieno": 2.99,
+    "nome": "Quark High Protein",
+    "marca": null,
+    "prezzo": 1.29,
+    "prezzoPieno": 2.58,
     "inOfferta": true,
     "sconto": 50,
-    "quantita": 0.25,
+    "quantita": 0.3994,
     "unita": "kg",
-    "prezzoUnitario": 5.96,
-    "url": "https://www.lidl.it/p/milbona-formaggio-grattugiato/p11024577",
-    "validoDal": "2026-11-11"
+    "prezzoUnitario": 3.23,
+    "url": "https://www.lidl.it/p/quark-high-protein/p11251928",
+    "validoDal": "2026-11-18"
    },
    {
-    "nome": "- Salsiccia di suino alla mantovana",
-    "marca": "-",
+    "nome": "Insalata iceberg",
+    "marca": null,
+    "prezzo": 0.99,
+    "prezzoPieno": 1.49,
+    "inOfferta": true,
+    "sconto": 34,
+    "quantita": null,
+    "unita": null,
+    "prezzoUnitario": null,
+    "url": "https://www.lidl.it/p/insalata-iceberg/p11151017",
+    "validoDal": "2026-11-18"
+   },
+   {
+    "nome": "Nixe Tonno a pinne gialle all'olio extra vergine di oliva",
+    "marca": "Nixe",
     "prezzo": 1.99,
     "prezzoPieno": 2.99,
     "inOfferta": true,
     "sconto": 33,
-    "quantita": 0.3002,
+    "quantita": 0.1949,
     "unita": "kg",
-    "prezzoUnitario": 6.63,
-    "url": "https://www.lidl.it/p/salsiccia-di-suino-alla-mantovana/p11140011",
-    "validoDal": "2026-11-11"
+    "prezzoUnitario": 10.21,
+    "url": "https://www.lidl.it/p/nixe-tonno-a-pinne-gialle-all-olio-extra-vergine-di-oliva/p11006548",
+    "validoDal": "2026-11-18"
    },
    {
-    "nome": "Lord Nelson Camomilla con melatonina",
-    "marca": "Lord Nelson",
-    "prezzo": 0.95,
-    "prezzoPieno": 1.39,
-    "inOfferta": true,
-    "sconto": 32,
-    "quantita": 0.064,
-    "unita": "kg",
-    "prezzoUnitario": 14.84,
-    "url": "https://www.lidl.it/p/lord-nelson-camomilla-con-melatonina/p11145980",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "Dal Salumiere Affettato di manzo",
+    "nome": "Dal Salumiere Petto di tacchino",
     "marca": "Dal Salumiere",
-    "prezzo": 1.69,
-    "prezzoPieno": 2.49,
+    "prezzo": 1.29,
+    "prezzoPieno": 1.89,
     "inOfferta": true,
     "sconto": 32,
-    "quantita": 0.075,
+    "quantita": 0.1401,
     "unita": "kg",
-    "prezzoUnitario": 22.53,
-    "url": "https://www.lidl.it/p/dal-salumiere-affettato-di-manzo/p11143894",
-    "validoDal": "2027-01-13"
+    "prezzoUnitario": 9.21,
+    "url": "https://www.lidl.it/p/dal-salumiere-petto-di-tacchino/p11146943",
+    "validoDal": "2026-11-18"
+   },
+   {
+    "nome": "ALESTO Frutta essiccata morbida",
+    "marca": "ALESTO",
+    "prezzo": 2.39,
+    "prezzoPieno": 3.49,
+    "inOfferta": true,
+    "sconto": 32,
+    "quantita": 0.2,
+    "unita": "kg",
+    "prezzoUnitario": 11.95,
+    "url": "https://www.lidl.it/p/alesto-frutta-essiccata-morbida/p11031202",
+    "validoDal": "2026-11-14"
+   },
+   {
+    "nome": "- Sovracosce di pollo",
+    "marca": "-",
+    "prezzo": 3.69,
+    "prezzoPieno": 5.39,
+    "inOfferta": true,
+    "sconto": 32,
+    "quantita": 0.45,
+    "unita": "kg",
+    "prezzoUnitario": 8.2,
+    "url": "https://www.lidl.it/p/sovracosce-di-pollo/p11142592",
+    "validoDal": "2026-11-18"
+   },
+   {
+    "nome": "Realforno Croissant con crema pasticcera",
+    "marca": "Realforno",
+    "prezzo": 1.59,
+    "prezzoPieno": 2.29,
+    "inOfferta": true,
+    "sconto": 31,
+    "quantita": 0.5,
+    "unita": "kg",
+    "prezzoUnitario": 3.18,
+    "url": "https://www.lidl.it/p/realforno-croissant-con-crema-pasticcera/p11039941",
+    "validoDal": "2026-11-18"
    },
    {
     "nome": "AIA AEQUILIBRIUM Petto di tacchino",
@@ -3735,17 +3696,17 @@
     "validoDal": "2026-11-11"
    },
    {
-    "nome": "Filetto di salmone",
-    "marca": null,
-    "prezzo": 2.19,
-    "prezzoPieno": 3.19,
+    "nome": "LINES Assorbenti Seta Ultra",
+    "marca": "LINES",
+    "prezzo": 2.59,
+    "prezzoPieno": 3.75,
     "inOfferta": true,
     "sconto": 31,
-    "quantita": 0.1,
-    "unita": "kg",
-    "prezzoUnitario": 21.9,
-    "url": "https://www.lidl.it/p/filetto-di-salmone/p11147891",
-    "validoDal": "2026-11-11"
+    "quantita": null,
+    "unita": null,
+    "prezzoUnitario": null,
+    "url": "https://www.lidl.it/p/lines-assorbenti-seta-ultra/p11145863",
+    "validoDal": "2026-11-18"
    },
    {
     "nome": "CHILLY Detergente intimo",
@@ -3759,19 +3720,6 @@
     "prezzoUnitario": 11.3,
     "url": "https://www.lidl.it/p/chilly-detergente-intimo/p11141415",
     "validoDal": "2026-11-11"
-   },
-   {
-    "nome": "Realforno Biscotti Fior di zucchero",
-    "marca": "Realforno",
-    "prezzo": 1.39,
-    "prezzoPieno": 1.99,
-    "inOfferta": true,
-    "sconto": 30,
-    "quantita": 0.6985,
-    "unita": "kg",
-    "prezzoUnitario": 1.99,
-    "url": "https://www.lidl.it/p/realforno-biscotti-fior-di-zucchero/p11143632",
-    "validoDal": "2026-12-22"
    },
    {
     "nome": "SENSODYNE Dentifricio",
@@ -3806,11 +3754,11 @@
     "prezzoPieno": 2.35,
     "inOfferta": true,
     "sconto": 28,
-    "quantita": 0.2201,
+    "quantita": 0.1794,
     "unita": "kg",
-    "prezzoUnitario": 7.68,
+    "prezzoUnitario": 9.42,
     "url": "https://www.lidl.it/p/philadelphia-philadelphia/p11007282",
-    "validoDal": "2026-11-11"
+    "validoDal": "2026-11-18"
    },
    {
     "nome": "Gastronomia di Mare Merluzzo d'Alaska panato",
@@ -3826,30 +3774,30 @@
     "validoDal": "2026-11-11"
    },
    {
-    "nome": "Gastronomia di Mare Filetti di limanda alla mugnaia",
-    "marca": "Gastronomia di Mare",
-    "prezzo": 2.49,
-    "prezzoPieno": 3.39,
+    "nome": "- Ali di pollo separate",
+    "marca": "-",
+    "prezzo": 1.85,
+    "prezzoPieno": 2.49,
     "inOfferta": true,
-    "sconto": 27,
-    "quantita": 0.2,
+    "sconto": 26,
+    "quantita": 0.4501,
     "unita": "kg",
-    "prezzoUnitario": 12.45,
-    "url": "https://www.lidl.it/p/gastronomia-di-mare-filetti-di-limanda-alla-mugnaia/p11137023",
-    "validoDal": "2026-11-04"
+    "prezzoUnitario": 4.11,
+    "url": "https://www.lidl.it/p/ali-di-pollo-separate/p11108542",
+    "validoDal": "2026-11-18"
    },
    {
-    "nome": "MARIBEL Miele",
-    "marca": "MARIBEL",
-    "prezzo": 3.99,
-    "prezzoPieno": 5.49,
+    "nome": "- Quarto posteriore di pollo",
+    "marca": "-",
+    "prezzo": 6.89,
+    "prezzoPieno": 9.29,
     "inOfferta": true,
-    "sconto": 27,
-    "quantita": 0.5,
+    "sconto": 26,
+    "quantita": 2.452,
     "unita": "kg",
-    "prezzoUnitario": 7.98,
-    "url": "https://www.lidl.it/p/maribel-miele/p11040821",
-    "validoDal": "2026-11-11"
+    "prezzoUnitario": 2.81,
+    "url": "https://www.lidl.it/p/quarto-posteriore-di-pollo/p11140222",
+    "validoDal": "2026-11-18"
    },
    {
     "nome": "DELUXE Gnocchi di patate ripieni",
@@ -3865,6 +3813,32 @@
     "validoDal": "2026-11-11"
    },
    {
+    "nome": "Favorina Torroncini alla mandorla",
+    "marca": "Favorina",
+    "prezzo": 1.49,
+    "prezzoPieno": 1.99,
+    "inOfferta": true,
+    "sconto": 25,
+    "quantita": 0.2,
+    "unita": "kg",
+    "prezzoUnitario": 7.45,
+    "url": "https://www.lidl.it/p/favorina-torroncini-alla-mandorla/p11143743",
+    "validoDal": "2026-11-11"
+   },
+   {
+    "nome": "Realforno Pancake",
+    "marca": "Realforno",
+    "prezzo": 1.49,
+    "prezzoPieno": 1.99,
+    "inOfferta": true,
+    "sconto": 25,
+    "quantita": 0.2801,
+    "unita": "kg",
+    "prezzoUnitario": 5.32,
+    "url": "https://www.lidl.it/p/realforno-pancake/p11147765",
+    "validoDal": "2026-11-18"
+   },
+   {
     "nome": "KINDER Bueno",
     "marca": "KINDER",
     "prezzo": 2.99,
@@ -3878,17 +3852,69 @@
     "validoDal": "2026-11-11"
    },
    {
-    "nome": "Antichi Maestri Grana Padano DOP",
-    "marca": "Antichi Maestri",
-    "prezzo": 2.19,
-    "prezzoPieno": 2.89,
+    "nome": "KINDER Maxi",
+    "marca": "KINDER",
+    "prezzo": 2.99,
+    "prezzoPieno": 3.99,
+    "inOfferta": true,
+    "sconto": 25,
+    "quantita": 0.21,
+    "unita": "kg",
+    "prezzoUnitario": 14.24,
+    "url": "https://www.lidl.it/p/kinder-maxi/p11147899",
+    "validoDal": "2026-11-18"
+   },
+   {
+    "nome": "Chef Select TO GO Sushi Box Sapporo",
+    "marca": "Chef Select TO GO",
+    "prezzo": 5.99,
+    "prezzoPieno": 7.99,
+    "inOfferta": true,
+    "sconto": 25,
+    "quantita": 0.4625,
+    "unita": "kg",
+    "prezzoUnitario": 12.95,
+    "url": "https://www.lidl.it/p/chef-select-to-go-sushi-box-sapporo/p11008351",
+    "validoDal": "2026-11-18"
+   },
+   {
+    "nome": "Dal Salumiere Salame Milano",
+    "marca": "Dal Salumiere",
+    "prezzo": 1.29,
+    "prezzoPieno": 1.69,
     "inOfferta": true,
     "sconto": 24,
-    "quantita": 0.15,
+    "quantita": 0.125,
     "unita": "kg",
-    "prezzoUnitario": 14.6,
-    "url": "https://www.lidl.it/p/antichi-maestri-grana-padano-dop/p11038969",
-    "validoDal": "2026-11-04"
+    "prezzoUnitario": 10.32,
+    "url": "https://www.lidl.it/p/dal-salumiere-salame-milano/p11143101",
+    "validoDal": "2027-01-13"
+   },
+   {
+    "nome": "Italiamo Gorgonzola DOP piccante",
+    "marca": "Italiamo",
+    "prezzo": 1.89,
+    "prezzoPieno": 2.49,
+    "inOfferta": true,
+    "sconto": 24,
+    "quantita": 0.2,
+    "unita": "kg",
+    "prezzoUnitario": 9.45,
+    "url": "https://www.lidl.it/p/italiamo-gorgonzola-dop-piccante/p11140086",
+    "validoDal": "2026-12-27"
+   },
+   {
+    "nome": "- Mini spiedini di pollo con suino",
+    "marca": "-",
+    "prezzo": 2.49,
+    "prezzoPieno": 3.29,
+    "inOfferta": true,
+    "sconto": 24,
+    "quantita": 0.3,
+    "unita": "kg",
+    "prezzoUnitario": 8.3,
+    "url": "https://www.lidl.it/p/mini-spiedini-di-pollo-con-suino/p11143378",
+    "validoDal": "2026-11-18"
    },
    {
     "nome": "Bellarom Caffè macinato Rosso",
@@ -3904,95 +3930,82 @@
     "validoDal": "2026-11-11"
    },
    {
-    "nome": "PARODONTAX Dentifricio",
-    "marca": "PARODONTAX",
-    "prezzo": 2.65,
-    "prezzoPieno": 3.49,
-    "inOfferta": true,
-    "sconto": 24,
-    "quantita": 0.075,
-    "unita": "l",
-    "prezzoUnitario": 35.33,
-    "url": "https://www.lidl.it/p/parodontax-dentifricio/p11006660",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "Dal Salumiere Spalla cotta",
-    "marca": "Dal Salumiere",
-    "prezzo": 1.19,
-    "prezzoPieno": 1.55,
+    "nome": "MARIBEL Confettura light",
+    "marca": "MARIBEL",
+    "prezzo": 1.69,
+    "prezzoPieno": 2.19,
     "inOfferta": true,
     "sconto": 23,
-    "quantita": 0.1501,
+    "quantita": 0.3798,
     "unita": "kg",
-    "prezzoUnitario": 7.93,
-    "url": "https://www.lidl.it/p/dal-salumiere-spalla-cotta/p11147485",
-    "validoDal": "2026-11-04"
+    "prezzoUnitario": 4.45,
+    "url": "https://www.lidl.it/p/maribel-confettura-light/p11008123",
+    "validoDal": "2026-11-18"
    },
    {
-    "nome": "Candeggina più spray +MOUSSE",
-    "marca": null,
+    "nome": "- Cordon bleu di tacchino",
+    "marca": "-",
     "prezzo": 1.99,
     "prezzoPieno": 2.59,
     "inOfferta": true,
     "sconto": 23,
-    "quantita": 0.691,
-    "unita": "l",
-    "prezzoUnitario": 2.88,
-    "url": "https://www.lidl.it/p/candeggina-piu-spray-mousse/p11149190",
-    "validoDal": "2026-11-04"
+    "quantita": 0.4901,
+    "unita": "kg",
+    "prezzoUnitario": 4.06,
+    "url": "https://www.lidl.it/p/cordon-bleu-di-tacchino/p11140219",
+    "validoDal": "2026-11-18"
    },
    {
-    "nome": "CAREFREE Salvaslip",
-    "marca": "CAREFREE",
+    "nome": "Salumeo Würstel di pollo e tacchino",
+    "marca": "Salumeo",
+    "prezzo": 1.99,
+    "prezzoPieno": 2.59,
+    "inOfferta": true,
+    "sconto": 23,
+    "quantita": null,
+    "unita": null,
+    "prezzoUnitario": null,
+    "url": "https://www.lidl.it/p/salumeo-wurstel-di-pollo-e-tacchino/p11142679",
+    "validoDal": "2026-11-18"
+   },
+   {
+    "nome": "Favorina Nocciolato al latte",
+    "marca": "Favorina",
     "prezzo": 2.29,
     "prezzoPieno": 2.99,
     "inOfferta": true,
     "sconto": 23,
-    "quantita": null,
-    "unita": null,
-    "prezzoUnitario": null,
-    "url": "https://www.lidl.it/p/carefree-salvaslip/p11007016",
-    "validoDal": "2026-11-04"
+    "quantita": 0.25,
+    "unita": "kg",
+    "prezzoUnitario": 9.16,
+    "url": "https://www.lidl.it/p/favorina-nocciolato-al-latte/p11142467",
+    "validoDal": "2026-11-18"
    },
    {
-    "nome": "Deluxe Salmone norvegese affumicato con pistacchio",
-    "marca": "Deluxe",
-    "prezzo": 3.29,
-    "prezzoPieno": 4.29,
+    "nome": "Favorina Nocciolato fondente",
+    "marca": "Favorina",
+    "prezzo": 2.29,
+    "prezzoPieno": 2.99,
     "inOfferta": true,
     "sconto": 23,
-    "quantita": 0.1,
+    "quantita": 0.25,
     "unita": "kg",
-    "prezzoUnitario": 32.9,
-    "url": "https://www.lidl.it/p/deluxe-salmone-norvegese-affumicato-con-pistacchio/p11146101",
-    "validoDal": "2026-11-04"
+    "prezzoUnitario": 9.16,
+    "url": "https://www.lidl.it/p/favorina-nocciolato-fondente/p11146855",
+    "validoDal": "2026-11-18"
    },
    {
-    "nome": "- Sovracosce di pollo",
-    "marca": "-",
-    "prezzo": 3.99,
-    "prezzoPieno": 5.19,
+    "nome": "Chef Select Pizza margherita",
+    "marca": "Chef Select",
+    "prezzo": 2.69,
+    "prezzoPieno": 3.49,
     "inOfferta": true,
     "sconto": 23,
-    "quantita": null,
-    "unita": null,
-    "prezzoUnitario": null,
-    "url": "https://www.lidl.it/p/sovracosce-di-pollo/p11141570",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "Freshona Cuori di carciofi a spicchi",
-    "marca": "Freshona",
-    "prezzo": 1.39,
-    "prezzoPieno": 1.79,
-    "inOfferta": true,
-    "sconto": 22,
-    "quantita": 0.3002,
+    "quantita": 0.3997,
     "unita": "kg",
-    "prezzoUnitario": 4.63,
-    "url": "https://www.lidl.it/p/freshona-cuori-di-carciofi-a-spicchi/p11139909",
-    "validoDal": "2026-11-04"
+    "prezzoUnitario": 6.73,
+    "url": "https://www.lidl.it/p/chef-select-pizza-margherita/p11140717",
+    "validoDal": "2026-11-18"
    },
    {
     "nome": "Merivio Robiola",
@@ -4021,43 +4034,17 @@
     "validoDal": "2026-11-11"
    },
    {
-    "nome": "STAR Dado",
-    "marca": "STAR",
-    "prezzo": 2.19,
-    "prezzoPieno": 2.79,
-    "inOfferta": true,
-    "sconto": 22,
-    "quantita": 0.3,
-    "unita": "kg",
-    "prezzoUnitario": 7.3,
-    "url": "https://www.lidl.it/p/star-dado/p11140791",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "Favorina Stollen con marzapane",
-    "marca": "Favorina",
+    "nome": "Belbake Cioccolato extra fondente",
+    "marca": "Belbake",
     "prezzo": 3.49,
     "prezzoPieno": 4.49,
     "inOfferta": true,
     "sconto": 22,
-    "quantita": 0.7505,
+    "quantita": 0.5,
     "unita": "kg",
-    "prezzoUnitario": 4.65,
-    "url": "https://www.lidl.it/p/favorina-stollen-con-marzapane/p11151501",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "- Tartare di bovino adulto scottona",
-    "marca": "-",
-    "prezzo": 3.59,
-    "prezzoPieno": 4.59,
-    "inOfferta": true,
-    "sconto": 22,
-    "quantita": 0.2,
-    "unita": "kg",
-    "prezzoUnitario": 17.95,
-    "url": "https://www.lidl.it/p/tartare-di-bovino-adulto-scottona/p11141738",
-    "validoDal": "2026-12-09"
+    "prezzoUnitario": 6.98,
+    "url": "https://www.lidl.it/p/belbake-cioccolato-extra-fondente/p11145403",
+    "validoDal": "2026-11-18"
    },
    {
     "nome": "Snack Day Cornetti di mais al formaggio",
@@ -4086,6 +4073,19 @@
     "validoDal": "2026-11-11"
    },
    {
+    "nome": "PARMALAT Latte Zymil senza lattosio",
+    "marca": "PARMALAT",
+    "prezzo": 1.49,
+    "prezzoPieno": 1.89,
+    "inOfferta": true,
+    "sconto": 21,
+    "quantita": null,
+    "unita": null,
+    "prezzoUnitario": null,
+    "url": "https://www.lidl.it/p/parmalat-latte-zymil-senza-lattosio/p11140613",
+    "validoDal": "2027-01-13"
+   },
+   {
     "nome": "Dal Salumiere Pancetta coppata",
     "marca": "Dal Salumiere",
     "prezzo": 1.69,
@@ -4112,56 +4112,30 @@
     "validoDal": "2026-11-11"
    },
    {
-    "nome": "Favorina Marrons glacés in pezzi",
-    "marca": "Favorina",
-    "prezzo": 2.99,
-    "prezzoPieno": 3.79,
+    "nome": "Antichi Maestri Grana Padano DOP a cubetti",
+    "marca": "Antichi Maestri",
+    "prezzo": 3.79,
+    "prezzoPieno": 4.79,
     "inOfferta": true,
     "sconto": 21,
-    "quantita": 0.25,
+    "quantita": 0.3001,
     "unita": "kg",
-    "prezzoUnitario": 11.96,
-    "url": "https://www.lidl.it/p/favorina-marrons-glaces-in-pezzi/p11147300",
-    "validoDal": "2026-11-04"
+    "prezzoUnitario": 12.63,
+    "url": "https://www.lidl.it/p/antichi-maestri-grana-padano-dop-a-cubetti/p11143284",
+    "validoDal": "2026-11-18"
    },
    {
-    "nome": "- Fesa di tacchino a fette",
-    "marca": "-",
-    "prezzo": 4.59,
-    "prezzoPieno": 5.79,
-    "inOfferta": true,
-    "sconto": 21,
-    "quantita": 0.45,
-    "unita": "kg",
-    "prezzoUnitario": 10.2,
-    "url": "https://www.lidl.it/p/fesa-di-tacchino-a-fette/p11139917",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "GILLETTE Rasoio",
-    "marca": "GILLETTE",
+    "nome": "Deluxe Gamberi rossi argentini",
+    "marca": "Deluxe",
     "prezzo": 5.49,
     "prezzoPieno": 6.99,
     "inOfferta": true,
     "sconto": 21,
-    "quantita": null,
-    "unita": null,
-    "prezzoUnitario": null,
-    "url": "https://www.lidl.it/p/gillette-rasoio/p11008335",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "KANIA Risotto in busta",
-    "marca": "KANIA",
-    "prezzo": 0.79,
-    "prezzoPieno": 0.99,
-    "inOfferta": true,
-    "sconto": 20,
-    "quantita": 0.1752,
+    "quantita": 0.3999,
     "unita": "kg",
-    "prezzoUnitario": 4.51,
-    "url": "https://www.lidl.it/p/kania-risotto-in-busta/p11040893",
-    "validoDal": "2026-11-04"
+    "prezzoUnitario": 13.73,
+    "url": "https://www.lidl.it/p/deluxe-gamberi-rossi-argentini/p11003530",
+    "validoDal": "2026-11-18"
    },
    {
     "nome": "Vallericca Lattughino Bio",
@@ -4190,6 +4164,19 @@
     "validoDal": "2026-11-11"
    },
    {
+    "nome": "Taverna Giuseppe Mini pizze Margherita",
+    "marca": "Taverna Giuseppe",
+    "prezzo": 1.59,
+    "prezzoPieno": 1.99,
+    "inOfferta": true,
+    "sconto": 20,
+    "quantita": 0.3597,
+    "unita": "kg",
+    "prezzoUnitario": 4.42,
+    "url": "https://www.lidl.it/p/taverna-giuseppe-mini-pizze-margherita/p11006626",
+    "validoDal": "2026-11-18"
+   },
+   {
     "nome": "Italiamo Trecce di mozzarella",
     "marca": "Italiamo",
     "prezzo": 1.59,
@@ -4201,6 +4188,19 @@
     "prezzoUnitario": 7.95,
     "url": "https://www.lidl.it/p/italiamo-trecce-di-mozzarella/p11031410",
     "validoDal": "2027-01-13"
+   },
+   {
+    "nome": "Realforno Biscotti Fior di riso e latte",
+    "marca": "Realforno",
+    "prezzo": 1.59,
+    "prezzoPieno": 1.99,
+    "inOfferta": true,
+    "sconto": 20,
+    "quantita": 0.7004,
+    "unita": "kg",
+    "prezzoUnitario": 2.27,
+    "url": "https://www.lidl.it/p/realforno-biscotti-fior-di-riso-e-latte/p11143611",
+    "validoDal": "2026-11-18"
    },
    {
     "nome": "Chef Select Olive verdi giganti",
@@ -4229,19 +4229,6 @@
     "validoDal": "2027-07-07"
    },
    {
-    "nome": "NUTELLA Biscuits",
-    "marca": "NUTELLA",
-    "prezzo": 2.79,
-    "prezzoPieno": 3.49,
-    "inOfferta": true,
-    "sconto": 20,
-    "quantita": 0.3039,
-    "unita": "kg",
-    "prezzoUnitario": 9.18,
-    "url": "https://www.lidl.it/p/nutella-biscuits/p11144576",
-    "validoDal": "2026-11-04"
-   },
-   {
     "nome": "- Tagliata di petto di pollo",
     "marca": "-",
     "prezzo": 3.19,
@@ -4255,17 +4242,17 @@
     "validoDal": "2026-11-11"
    },
    {
-    "nome": "Gastronomia di Mare Filetto di salmone con pelle",
-    "marca": "Gastronomia di Mare",
-    "prezzo": 4.79,
-    "prezzoPieno": 5.99,
+    "nome": "Dal Salumiere Prosciutto crudo stagionato",
+    "marca": "Dal Salumiere",
+    "prezzo": 2.19,
+    "prezzoPieno": 2.69,
     "inOfferta": true,
-    "sconto": 20,
-    "quantita": 0.25,
+    "sconto": 19,
+    "quantita": 0.1,
     "unita": "kg",
-    "prezzoUnitario": 19.16,
-    "url": "https://www.lidl.it/p/gastronomia-di-mare-filetto-di-salmone-con-pelle/p11000965",
-    "validoDal": "2026-11-04"
+    "prezzoUnitario": 21.9,
+    "url": "https://www.lidl.it/p/dal-salumiere-prosciutto-crudo-stagionato/p11147734",
+    "validoDal": "2027-01-06"
    },
    {
     "nome": "Latte in polvere 2",
@@ -4281,6 +4268,19 @@
     "validoDal": "2026-11-11"
    },
    {
+    "nome": "- Braciole di coppa di suino",
+    "marca": "-",
+    "prezzo": 4.49,
+    "prezzoPieno": 5.49,
+    "inOfferta": true,
+    "sconto": 18,
+    "quantita": 0.7005,
+    "unita": "kg",
+    "prezzoUnitario": 6.41,
+    "url": "https://www.lidl.it/p/braciole-di-coppa-di-suino/p11140038",
+    "validoDal": "2026-11-18"
+   },
+   {
     "nome": "- Macinato di bovino adulto scottona",
     "marca": "-",
     "prezzo": 4.99,
@@ -4292,6 +4292,19 @@
     "prezzoUnitario": 12.48,
     "url": "https://www.lidl.it/p/macinato-di-bovino-adulto-scottona/p11141740",
     "validoDal": "2026-11-11"
+   },
+   {
+    "nome": "- Fettine per pizzaiola di bovino adulto scottona",
+    "marca": "-",
+    "prezzo": 13.99,
+    "prezzoPieno": 15.99,
+    "inOfferta": true,
+    "sconto": 13,
+    "quantita": null,
+    "unita": null,
+    "prezzoUnitario": null,
+    "url": "https://www.lidl.it/p/fettine-per-pizzaiola-di-bovino-adulto-scottona/p11141736",
+    "validoDal": "2026-11-18"
    },
    {
     "nome": "- Fettine di vitello",
@@ -4307,6 +4320,32 @@
     "validoDal": "2026-11-11"
    },
    {
+    "nome": "MILA'S WORLD Paté per gatti",
+    "marca": "MILA'S WORLD",
+    "prezzo": 0.45,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.1,
+    "unita": "kg",
+    "prezzoUnitario": 4.5,
+    "url": "https://www.lidl.it/p/mila-s-world-pate-per-gatti/p11713656",
+    "validoDal": null
+   },
+   {
+    "nome": "MILA'S WORLD Cibo umido per gatti",
+    "marca": "MILA'S WORLD",
+    "prezzo": 0.59,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.1,
+    "unita": "kg",
+    "prezzoUnitario": 5.9,
+    "url": "https://www.lidl.it/p/mila-s-world-cibo-umido-per-gatti/p11678701",
+    "validoDal": null
+   },
+   {
     "nome": "- Donut al gusto di fragola e marshmallow",
     "marca": "-",
     "prezzo": 0.65,
@@ -4318,6 +4357,19 @@
     "prezzoUnitario": 11.61,
     "url": "https://www.lidl.it/p/donut-al-gusto-di-fragola-e-marshmallow/p11006798",
     "validoDal": "2026-11-11"
+   },
+   {
+    "nome": "MAX'S WORLD Paté per cani di taglia mini",
+    "marca": "MAX'S WORLD",
+    "prezzo": 0.65,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.1501,
+    "unita": "kg",
+    "prezzoUnitario": 4.33,
+    "url": "https://www.lidl.it/p/max-s-world-pate-per-cani-di-taglia-mini/p11316284",
+    "validoDal": null
    },
    {
     "nome": "MELLIN Merenda alla frutta",
@@ -4333,43 +4385,160 @@
     "validoDal": "2026-11-11"
    },
    {
-    "nome": "GRANAROLO Latte senza lattosio parzialmente scremato",
-    "marca": "GRANAROLO",
+    "nome": "MAX'S WORLD Bocconcini in salsa per cani",
+    "marca": "MAX'S WORLD",
+    "prezzo": 0.69,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.4157,
+    "unita": "kg",
+    "prezzoUnitario": 1.66,
+    "url": "https://www.lidl.it/p/max-s-world-bocconcini-in-salsa-per-cani/p11144316",
+    "validoDal": null
+   },
+   {
+    "nome": "MILA'S WORLD Bocconcini per gatto in salsa",
+    "marca": "MILA'S WORLD",
+    "prezzo": 0.69,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.4157,
+    "unita": "kg",
+    "prezzoUnitario": 1.66,
+    "url": "https://www.lidl.it/p/mila-s-world-bocconcini-per-gatto-in-salsa/p11144370",
+    "validoDal": null
+   },
+   {
+    "nome": "MILA'S WORLD Mousse gourmet per gatti",
+    "marca": "MILA'S WORLD",
+    "prezzo": 0.69,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.085,
+    "unita": "kg",
+    "prezzoUnitario": 8.12,
+    "url": "https://www.lidl.it/p/mila-s-world-mousse-gourmet-per-gatti/p11316669",
+    "validoDal": null
+   },
+   {
+    "nome": "MILA'S WORLD Patè per gatti",
+    "marca": "MILA'S WORLD",
+    "prezzo": 0.79,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.4051,
+    "unita": "kg",
+    "prezzoUnitario": 1.95,
+    "url": "https://www.lidl.it/p/mila-s-world-pate-per-gatti/p11144369",
+    "validoDal": null
+   },
+   {
+    "nome": "Barretta gourmet per cani con agnello e mirtillo",
+    "marca": "Max's World",
+    "prezzo": 0.79,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.025,
+    "unita": "kg",
+    "prezzoUnitario": 31.6,
+    "url": "https://www.lidl.it/p/barretta-gourmet-per-cani-con-agnello-e-mirtillo/p11207947",
+    "validoDal": "2026-11-18"
+   },
+   {
+    "nome": "MAX'S WORLD Paté per cani",
+    "marca": "MAX'S WORLD",
+    "prezzo": 0.85,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.3004,
+    "unita": "kg",
+    "prezzoUnitario": 2.83,
+    "url": "https://www.lidl.it/p/max-s-world-pate-per-cani/p11316017",
+    "validoDal": null
+   },
+   {
+    "nome": "OREO Oreo® donut",
+    "marca": "OREO",
     "prezzo": 0.89,
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": null,
-    "unita": null,
-    "prezzoUnitario": null,
-    "url": "https://www.lidl.it/p/granarolo-latte-senza-lattosio-parzialmente-scremato/p11149244",
-    "validoDal": "2026-11-01"
-   },
-   {
-    "nome": "Favorina Babbo Natale di cioccolato al latte",
-    "marca": "Favorina",
-    "prezzo": 0.99,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.11,
+    "quantita": 0.073,
     "unita": "kg",
-    "prezzoUnitario": 9.0,
-    "url": "https://www.lidl.it/p/favorina-babbo-natale-di-cioccolato-al-latte/p11007581",
-    "validoDal": "2026-11-04"
+    "prezzoUnitario": 12.19,
+    "url": "https://www.lidl.it/p/oreo-oreo-donut/p11004847",
+    "validoDal": "2026-11-18"
    },
    {
-    "nome": "PERONI Birra",
-    "marca": "PERONI",
+    "nome": "Favorina Mini panettone con gocce di cioccolato",
+    "marca": "Favorina",
+    "prezzo": 0.89,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.1,
+    "unita": "kg",
+    "prezzoUnitario": 8.9,
+    "url": "https://www.lidl.it/p/favorina-mini-panettone-con-gocce-di-cioccolato/p11115722",
+    "validoDal": "2026-11-18"
+   },
+   {
+    "nome": "Favorina Mini panettone classico",
+    "marca": "Favorina",
+    "prezzo": 0.89,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.1,
+    "unita": "kg",
+    "prezzoUnitario": 8.9,
+    "url": "https://www.lidl.it/p/favorina-mini-panettone-classico/p11140010",
+    "validoDal": "2026-11-18"
+   },
+   {
+    "nome": "MAX'S WORLD Paté per cani",
+    "marca": "MAX'S WORLD",
+    "prezzo": 0.95,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.3992,
+    "unita": "kg",
+    "prezzoUnitario": 2.38,
+    "url": "https://www.lidl.it/p/max-s-world-pate-per-cani/p11679191",
+    "validoDal": null
+   },
+   {
+    "nome": "PARMALAT Zymil Yogurt alla greca senza lattosio",
+    "marca": "PARMALAT",
     "prezzo": 0.99,
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.66,
-    "unita": "l",
-    "prezzoUnitario": 1.5,
-    "url": "https://www.lidl.it/p/peroni-birra/p11148250",
-    "validoDal": "2026-11-01"
+    "quantita": 0.15,
+    "unita": "kg",
+    "prezzoUnitario": 6.6,
+    "url": "https://www.lidl.it/p/parmalat-zymil-yogurt-alla-greca-senza-lattosio/p11006690",
+    "validoDal": "2026-11-22"
+   },
+   {
+    "nome": "MAX'S WORLD Salsa topping gourmet per cani",
+    "marca": "MAX'S WORLD",
+    "prezzo": 0.99,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.1,
+    "unita": "kg",
+    "prezzoUnitario": 9.9,
+    "url": "https://www.lidl.it/p/max-s-world-salsa-topping-gourmet-per-cani/p11208621",
+    "validoDal": "2026-11-18"
    },
    {
     "nome": "Favorina Mini Panettone con crema speculoos",
@@ -4385,43 +4554,82 @@
     "validoDal": "2026-11-11"
    },
    {
-    "nome": "NEGRONI Mortadella Bologna IGP",
-    "marca": "NEGRONI",
+    "nome": "Max's World Paté gourmet per cani con tacchino, riso e carote",
+    "marca": "Max's World",
     "prezzo": 1.09,
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.1,
+    "quantita": 0.3003,
     "unita": "kg",
-    "prezzoUnitario": 10.9,
-    "url": "https://www.lidl.it/p/negroni-mortadella-bologna-igp/p11149246",
-    "validoDal": "2026-11-01"
+    "prezzoUnitario": 3.63,
+    "url": "https://www.lidl.it/p/max-s-world-pate-gourmet-per-cani-con-tacchino-riso-e-carote/p11525944",
+    "validoDal": null
    },
    {
-    "nome": "Deluxe Orecchiette al grano arso",
-    "marca": "Deluxe",
-    "prezzo": 1.29,
+    "nome": "Max's World Paté gourmet per cani con manzo e verdure",
+    "marca": "Max's World",
+    "prezzo": 1.09,
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.3994,
+    "quantita": 0.3003,
     "unita": "kg",
-    "prezzoUnitario": 3.23,
-    "url": "https://www.lidl.it/p/deluxe-orecchiette-al-grano-arso/p11143431",
-    "validoDal": "2026-11-04"
+    "prezzoUnitario": 3.63,
+    "url": "https://www.lidl.it/p/max-s-world-pate-gourmet-per-cani-con-manzo-e-verdure/p11525952",
+    "validoDal": null
    },
    {
-    "nome": "MUTTI Polpa di pomodoro",
-    "marca": "MUTTI",
+    "nome": "Certossa Pan bauletto integrale XXL",
+    "marca": "Certossa",
+    "prezzo": 1.19,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": null,
+    "unita": null,
+    "prezzoUnitario": null,
+    "url": "https://www.lidl.it/p/certossa-pan-bauletto-integrale-xxl/p11082264",
+    "validoDal": "2026-11-22"
+   },
+   {
+    "nome": "MILA'S WORLD Lettiera igienica agglomerante per gatti",
+    "marca": "MILA'S WORLD",
+    "prezzo": 1.19,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 4.9583,
+    "unita": "kg",
+    "prezzoUnitario": 0.24,
+    "url": "https://www.lidl.it/p/mila-s-world-lettiera-igienica-agglomerante-per-gatti/p11141858",
+    "validoDal": null
+   },
+   {
+    "nome": "MILA'S WORLD Lettiera igienica agglomerante XXL",
+    "marca": "MILA'S WORLD",
+    "prezzo": 1.19,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": null,
+    "unita": null,
+    "prezzoUnitario": null,
+    "url": "https://www.lidl.it/p/mila-s-world-lettiera-igienica-agglomerante-xxl/p11142383",
+    "validoDal": "2026-11-18"
+   },
+   {
+    "nome": "MILA'S WORLD Bocconcini per gatti",
+    "marca": "MILA'S WORLD",
     "prezzo": 1.35,
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.9,
+    "quantita": 0.3401,
     "unita": "kg",
-    "prezzoUnitario": 1.5,
-    "url": "https://www.lidl.it/p/mutti-polpa-di-pomodoro/p11146529",
-    "validoDal": "2026-11-01"
+    "prezzoUnitario": 3.97,
+    "url": "https://www.lidl.it/p/mila-s-world-bocconcini-per-gatti/p11713660",
+    "validoDal": null
    },
    {
     "nome": "Italiamo Fregola fine",
@@ -4450,17 +4658,30 @@
     "validoDal": "2026-11-11"
    },
    {
-    "nome": "GRANAROLO Stracchino",
-    "marca": "GRANAROLO",
+    "nome": "Kefir alla frutta XXL",
+    "marca": null,
     "prezzo": 1.39,
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.2,
+    "quantita": null,
+    "unita": null,
+    "prezzoUnitario": null,
+    "url": "https://www.lidl.it/p/kefir-alla-frutta-xxl/p11688871",
+    "validoDal": "2026-11-22"
+   },
+   {
+    "nome": "MILA'S WORLD Snack croccanti ripieni per gatti",
+    "marca": "MILA'S WORLD",
+    "prezzo": 1.45,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.1499,
     "unita": "kg",
-    "prezzoUnitario": 6.95,
-    "url": "https://www.lidl.it/p/granarolo-stracchino/p11972074",
-    "validoDal": "2026-11-01"
+    "prezzoUnitario": 9.67,
+    "url": "https://www.lidl.it/p/mila-s-world-snack-croccanti-ripieni-per-gatti/p11679061",
+    "validoDal": null
    },
    {
     "nome": "FAVORINA Calendario dell'Avvento",
@@ -4476,30 +4697,17 @@
     "validoDal": "2026-11-11"
    },
    {
-    "nome": "Deluxe Mini vol-au-vent di pasta sfoglia",
-    "marca": "Deluxe",
+    "nome": "Raviolini",
+    "marca": null,
     "prezzo": 1.49,
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.08,
+    "quantita": 0.25,
     "unita": "kg",
-    "prezzoUnitario": 18.63,
-    "url": "https://www.lidl.it/p/deluxe-mini-vol-au-vent-di-pasta-sfoglia/p11030688",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "DELUXE Barretta croccante",
-    "marca": "DELUXE",
-    "prezzo": 1.49,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.1,
-    "unita": "kg",
-    "prezzoUnitario": 14.9,
-    "url": "https://www.lidl.it/p/deluxe-barretta-croccante/p11140100",
-    "validoDal": "2026-11-04"
+    "prezzoUnitario": 5.96,
+    "url": "https://www.lidl.it/p/raviolini/p11031078",
+    "validoDal": "2026-11-18"
    },
    {
     "nome": "Italiamo Mozzarella di Bufala Campana DOP senza lattosio",
@@ -4515,17 +4723,121 @@
     "validoDal": null
    },
    {
-    "nome": "FINI Le paste fresche di Telesforo - Tortellini al prosciutto crudo",
-    "marca": "FINI",
-    "prezzo": 1.59,
+    "nome": "Snack per l'igiene dentale",
+    "marca": "MAX'S WORLD",
+    "prezzo": 1.49,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.1,
+    "unita": "kg",
+    "prezzoUnitario": 14.9,
+    "url": "https://www.lidl.it/p/snack-per-l-igiene-dentale/p11207944",
+    "validoDal": "2026-11-18"
+   },
+   {
+    "nome": "Snack per l'igiene dentale",
+    "marca": "MAX'S WORLD",
+    "prezzo": 1.49,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.1,
+    "unita": "kg",
+    "prezzoUnitario": 14.9,
+    "url": "https://www.lidl.it/p/snack-per-l-igiene-dentale/p11207946",
+    "validoDal": "2026-11-18"
+   },
+   {
+    "nome": "MAX'S WORLD Snack per cani",
+    "marca": "MAX'S WORLD",
+    "prezzo": 1.49,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.1,
+    "unita": "kg",
+    "prezzoUnitario": 14.9,
+    "url": "https://www.lidl.it/p/max-s-world-snack-per-cani/p11235208",
+    "validoDal": "2026-11-18"
+   },
+   {
+    "nome": "Mila's World Latte per gatti",
+    "marca": "Mila's World",
+    "prezzo": 1.49,
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
     "quantita": 0.3995,
     "unita": "kg",
-    "prezzoUnitario": 3.98,
-    "url": "https://www.lidl.it/p/fini-le-paste-fresche-di-telesforo-tortellini-al-prosciutto-crudo/p11147089",
-    "validoDal": "2026-11-01"
+    "prezzoUnitario": 3.73,
+    "url": "https://www.lidl.it/p/mila-s-world-latte-per-gatti/p11316679",
+    "validoDal": null
+   },
+   {
+    "nome": "MAX'S WORLD Paté gourmet per cani",
+    "marca": "MAX'S WORLD",
+    "prezzo": 1.49,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.3995,
+    "unita": "kg",
+    "prezzoUnitario": 3.73,
+    "url": "https://www.lidl.it/p/max-s-world-pate-gourmet-per-cani/p11679189",
+    "validoDal": null
+   },
+   {
+    "nome": "FAVORINA Praline di cioccolato al latte",
+    "marca": "FAVORINA",
+    "prezzo": 1.59,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.2,
+    "unita": "kg",
+    "prezzoUnitario": 7.95,
+    "url": "https://www.lidl.it/p/favorina-praline-di-cioccolato-al-latte/p11007018",
+    "validoDal": "2026-11-18"
+   },
+   {
+    "nome": "PERUGINA NERO Cioccolato",
+    "marca": "PERUGINA NERO",
+    "prezzo": 1.59,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.085,
+    "unita": "kg",
+    "prezzoUnitario": 18.71,
+    "url": "https://www.lidl.it/p/perugina-nero-cioccolato/p11008275",
+    "validoDal": "2026-11-18"
+   },
+   {
+    "nome": "LE NATURELLE 6 Uova fresche",
+    "marca": "LE NATURELLE",
+    "prezzo": 1.59,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 6.0,
+    "unita": "pz",
+    "prezzoUnitario": 0.27,
+    "url": "https://www.lidl.it/p/le-naturelle-6-uova-fresche/p11144972",
+    "validoDal": "2026-11-22"
+   },
+   {
+    "nome": "MAX'S WORLD Biscottini per cani",
+    "marca": "MAX'S WORLD",
+    "prezzo": 1.59,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.5,
+    "unita": "kg",
+    "prezzoUnitario": 3.18,
+    "url": "https://www.lidl.it/p/max-s-world-biscottini-per-cani/p11679307",
+    "validoDal": null
    },
    {
     "nome": "PFANNER Bevanda alla frutta",
@@ -4541,7 +4853,20 @@
     "validoDal": "2026-11-11"
    },
    {
-    "nome": "Deluxe Gnocchi di patate con ceci, semi di chia e curcuma",
+    "nome": "Deluxe Sugo all'astice americano",
+    "marca": "Deluxe",
+    "prezzo": 1.69,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.15,
+    "unita": "kg",
+    "prezzoUnitario": 11.27,
+    "url": "https://www.lidl.it/p/deluxe-sugo-all-astice-americano/p11142420",
+    "validoDal": "2026-11-18"
+   },
+   {
+    "nome": "Deluxe Gnocchi di patate all'ortica",
     "marca": "Deluxe",
     "prezzo": 1.69,
     "prezzoPieno": null,
@@ -4550,8 +4875,8 @@
     "quantita": 0.3995,
     "unita": "kg",
     "prezzoUnitario": 4.23,
-    "url": "https://www.lidl.it/p/deluxe-gnocchi-di-patate-con-ceci-semi-di-chia-e-curcuma/p11144374",
-    "validoDal": "2026-11-04"
+    "url": "https://www.lidl.it/p/deluxe-gnocchi-di-patate-all-ortica/p11144376",
+    "validoDal": "2026-11-18"
    },
    {
     "nome": "Deluxe Gnocchi di patate con zucca e amaretto",
@@ -4565,45 +4890,6 @@
     "prezzoUnitario": 4.23,
     "url": "https://www.lidl.it/p/deluxe-gnocchi-di-patate-con-zucca-e-amaretto/p11146384",
     "validoDal": "2026-11-11"
-   },
-   {
-    "nome": "Eridanous Fogli di pasta fillo",
-    "marca": "Eridanous",
-    "prezzo": 1.69,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.5,
-    "unita": "kg",
-    "prezzoUnitario": 3.38,
-    "url": "https://www.lidl.it/p/eridanous-fogli-di-pasta-fillo/p11150461",
-    "validoDal": "2026-11-08"
-   },
-   {
-    "nome": "DELUXE Medaglioni con formaggio di capra, frutta secca e miele",
-    "marca": "DELUXE",
-    "prezzo": 1.69,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.25,
-    "unita": "kg",
-    "prezzoUnitario": 6.76,
-    "url": "https://www.lidl.it/p/deluxe-medaglioni-con-formaggio-di-capra-frutta-secca-e-miele/p11206448",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "DELUXE Panzerotti ripieni",
-    "marca": "DELUXE",
-    "prezzo": 1.79,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.25,
-    "unita": "kg",
-    "prezzoUnitario": 7.16,
-    "url": "https://www.lidl.it/p/deluxe-panzerotti-ripieni/p11031191",
-    "validoDal": "2026-11-04"
    },
    {
     "nome": "STAR Pesto Tigullio",
@@ -4630,6 +4916,45 @@
     "prezzoUnitario": 7.16,
     "url": "https://www.lidl.it/p/deluxe-pasta-fresca-all-uovo/p11101893",
     "validoDal": "2026-11-11"
+   },
+   {
+    "nome": "Deluxe Paté di \"Cipolla Rossa di Tropea Calabria IGP\"",
+    "marca": "Deluxe",
+    "prezzo": 1.79,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.19,
+    "unita": "kg",
+    "prezzoUnitario": 9.42,
+    "url": "https://www.lidl.it/p/deluxe-pate-di-cipolla-rossa-di-tropea-calabria-igp/p11141536",
+    "validoDal": "2026-11-18"
+   },
+   {
+    "nome": "Deluxe Girasoli al nero di seppia con ripieno al salmone",
+    "marca": "Deluxe",
+    "prezzo": 1.79,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.25,
+    "unita": "kg",
+    "prezzoUnitario": 7.16,
+    "url": "https://www.lidl.it/p/deluxe-girasoli-al-nero-di-seppia-con-ripieno-al-salmone/p11144348",
+    "validoDal": "2026-11-18"
+   },
+   {
+    "nome": "Deluxe Risotto Carnaroli con \"Radicchio di Chioggia IGP\" e scamorza",
+    "marca": "Deluxe",
+    "prezzo": 1.79,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.2101,
+    "unita": "kg",
+    "prezzoUnitario": 8.52,
+    "url": "https://www.lidl.it/p/deluxe-risotto-carnaroli-con-radicchio-di-chioggia-igp-e-scamorza/p11145150",
+    "validoDal": "2026-11-18"
    },
    {
     "nome": "Deluxe Ravioli alla zucca e castagne",
@@ -4671,17 +4996,30 @@
     "validoDal": "2026-11-11"
    },
    {
-    "nome": "DELUXE Girasoli con faraona, pinoli e uvetta",
-    "marca": "DELUXE",
+    "nome": "PERNIGOTTI Gianduiotti al pistacchio",
+    "marca": "PERNIGOTTI",
     "prezzo": 1.79,
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.25,
+    "quantita": 0.085,
     "unita": "kg",
-    "prezzoUnitario": 7.16,
-    "url": "https://www.lidl.it/p/deluxe-girasoli-con-faraona-pinoli-e-uvetta/p11149165",
-    "validoDal": "2026-11-04"
+    "prezzoUnitario": 21.06,
+    "url": "https://www.lidl.it/p/pernigotti-gianduiotti-al-pistacchio/p11149234",
+    "validoDal": "2026-11-18"
+   },
+   {
+    "nome": "Palmine al formaggio",
+    "marca": null,
+    "prezzo": 1.79,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.1,
+    "unita": "kg",
+    "prezzoUnitario": 17.9,
+    "url": "https://www.lidl.it/p/palmine-al-formaggio/p11150326",
+    "validoDal": "2026-11-18"
    },
    {
     "nome": "FAVORINA Schiaccianoci di cioccolato",
@@ -4697,17 +5035,17 @@
     "validoDal": "2026-11-11"
    },
    {
-    "nome": "VALFRUTTA Succo di frutta",
-    "marca": "VALFRUTTA",
-    "prezzo": 1.85,
+    "nome": "PERNIGOTTI Gianduiotti al caramello",
+    "marca": "PERNIGOTTI",
+    "prezzo": 1.79,
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 1.5948,
-    "unita": "l",
-    "prezzoUnitario": 1.16,
-    "url": "https://www.lidl.it/p/valfrutta-succo-di-frutta/p11147159",
-    "validoDal": "2026-11-01"
+    "quantita": 0.085,
+    "unita": "kg",
+    "prezzoUnitario": 21.06,
+    "url": "https://www.lidl.it/p/pernigotti-gianduiotti-al-caramello/p11972913",
+    "validoDal": "2026-11-18"
    },
    {
     "nome": "CALVÉ Maionese classica",
@@ -4723,34 +5061,60 @@
     "validoDal": "2026-11-11"
    },
    {
-    "nome": "GRANAROLO Mozzarella",
-    "marca": "GRANAROLO",
+    "nome": "VERGANI Torroncini Bonny",
+    "marca": "VERGANI",
     "prezzo": 1.89,
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.3,
+    "quantita": 0.13,
     "unita": "kg",
-    "prezzoUnitario": 6.3,
-    "url": "https://www.lidl.it/p/granarolo-mozzarella/p11149243",
-    "validoDal": "2026-11-01"
+    "prezzoUnitario": 14.54,
+    "url": "https://www.lidl.it/p/vergani-torroncini-bonny/p11146141",
+    "validoDal": "2026-11-18"
    },
    {
-    "nome": "YOMO Yogurt intero al malto, caffè, vaniglia e biscotto",
-    "marca": "YOMO",
+    "nome": "VERGANI Torroncini morbidi",
+    "marca": "VERGANI",
     "prezzo": 1.89,
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": null,
-    "unita": null,
-    "prezzoUnitario": null,
-    "url": "https://www.lidl.it/p/yomo-yogurt-intero-al-malto-caffe-vaniglia-e-biscotto/p11525947",
-    "validoDal": "2026-11-01"
+    "quantita": 0.13,
+    "unita": "kg",
+    "prezzoUnitario": 14.54,
+    "url": "https://www.lidl.it/p/vergani-torroncini-morbidi/p11146142",
+    "validoDal": "2026-11-18"
    },
    {
-    "nome": "FAVORINA Biscotti speziati",
+    "nome": "VERGANI Torroncini friabili",
+    "marca": "VERGANI",
+    "prezzo": 1.89,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.13,
+    "unita": "kg",
+    "prezzoUnitario": 14.54,
+    "url": "https://www.lidl.it/p/vergani-torroncini-friabili/p11146143",
+    "validoDal": "2026-11-18"
+   },
+   {
+    "nome": "FAVORINA Figure natalizie di cioccolato al latte",
     "marca": "FAVORINA",
+    "prezzo": 1.99,
+    "prezzoPieno": null,
+    "inOfferta": false,
+    "sconto": null,
+    "quantita": 0.125,
+    "unita": "kg",
+    "prezzoUnitario": 15.92,
+    "url": "https://www.lidl.it/p/favorina-figure-natalizie-di-cioccolato-al-latte/p11000936",
+    "validoDal": "2026-11-18"
+   },
+   {
+    "nome": "Favorina Biscotti speziati",
+    "marca": "Favorina",
     "prezzo": 1.99,
     "prezzoPieno": null,
     "inOfferta": false,
@@ -4762,151 +5126,8 @@
     "validoDal": "2026-11-11"
    },
    {
-    "nome": "Deluxe Jamón Serrano Gran Reserva",
-    "marca": "Deluxe",
-    "prezzo": 1.99,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.07,
-    "unita": "kg",
-    "prezzoUnitario": 28.43,
-    "url": "https://www.lidl.it/p/deluxe-jamon-serrano-gran-reserva/p11006770",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "FAVORINA Bastoncini natalizi al cioccolato",
-    "marca": "FAVORINA",
-    "prezzo": 1.99,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.15,
-    "unita": "kg",
-    "prezzoUnitario": 13.27,
-    "url": "https://www.lidl.it/p/favorina-bastoncini-natalizi-al-cioccolato/p11007011",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "ERIDANOUS Halva",
-    "marca": "ERIDANOUS",
-    "prezzo": 1.99,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.25,
-    "unita": "kg",
-    "prezzoUnitario": 7.96,
-    "url": "https://www.lidl.it/p/eridanous-halva/p11041597",
-    "validoDal": "2026-11-08"
-   },
-   {
-    "nome": "Deluxe Crème Brûlée",
-    "marca": "Deluxe",
-    "prezzo": 1.99,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.2,
-    "unita": "kg",
-    "prezzoUnitario": 9.95,
-    "url": "https://www.lidl.it/p/deluxe-creme-brulee/p11100481",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "Italiamo Arancini di riso",
-    "marca": "Italiamo",
-    "prezzo": 1.99,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.5,
-    "unita": "kg",
-    "prezzoUnitario": 3.98,
-    "url": "https://www.lidl.it/p/italiamo-arancini-di-riso/p11140407",
-    "validoDal": "2026-11-15"
-   },
-   {
-    "nome": "DELUXE Croccante",
-    "marca": "DELUXE",
-    "prezzo": 1.99,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.14,
-    "unita": "kg",
-    "prezzoUnitario": 14.21,
-    "url": "https://www.lidl.it/p/deluxe-croccante/p11141043",
-    "validoDal": "2026-11-11"
-   },
-   {
-    "nome": "Italiamo Pasta e broccoli",
-    "marca": "Italiamo",
-    "prezzo": 1.99,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.5,
-    "unita": "kg",
-    "prezzoUnitario": 3.98,
-    "url": "https://www.lidl.it/p/italiamo-pasta-e-broccoli/p11141335",
-    "validoDal": "2026-11-15"
-   },
-   {
-    "nome": "Italiamo Contorno di patate, carote, zucchine e olive",
-    "marca": "Italiamo",
-    "prezzo": 1.99,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.4502,
-    "unita": "kg",
-    "prezzoUnitario": 4.42,
-    "url": "https://www.lidl.it/p/italiamo-contorno-di-patate-carote-zucchine-e-olive/p11142638",
-    "validoDal": "2026-11-15"
-   },
-   {
-    "nome": "Deluxe Culurgiones ai funghi porcini, patate e pecorino",
-    "marca": "Deluxe",
-    "prezzo": 1.99,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.3002,
-    "unita": "kg",
-    "prezzoUnitario": 6.63,
-    "url": "https://www.lidl.it/p/deluxe-culurgiones-ai-funghi-porcini-patate-e-pecorino/p11145804",
-    "validoDal": "2026-11-11"
-   },
-   {
-    "nome": "Deluxe Pesto al tonno con pistacchi e limone",
-    "marca": "Deluxe",
-    "prezzo": 1.99,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.1901,
-    "unita": "kg",
-    "prezzoUnitario": 10.47,
-    "url": "https://www.lidl.it/p/deluxe-pesto-al-tonno-con-pistacchi-e-limone/p11147611",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "SANT'ANNA Acqua minerale naturale",
-    "marca": "SANT'ANNA",
-    "prezzo": 1.99,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 7.96,
-    "unita": "l",
-    "prezzoUnitario": 0.25,
-    "url": "https://www.lidl.it/p/sant-anna-acqua-minerale-naturale/p11148987",
-    "validoDal": "2026-11-01"
-   },
-   {
-    "nome": "Eridanous Foglie di vite ripiene di riso",
-    "marca": "Eridanous",
+    "nome": "MULINO BIANCO Flauti",
+    "marca": "MULINO BIANCO",
     "prezzo": 1.99,
     "prezzoPieno": null,
     "inOfferta": false,
@@ -4914,320 +5135,21 @@
     "quantita": 0.2799,
     "unita": "kg",
     "prezzoUnitario": 7.11,
-    "url": "https://www.lidl.it/p/eridanous-foglie-di-vite-ripiene-di-riso/p11149996",
-    "validoDal": "2026-11-08"
+    "url": "https://www.lidl.it/p/mulino-bianco-flauti/p11006507",
+    "validoDal": "2026-11-22"
    },
    {
-    "nome": "Eridanous Grissini con semi di girasole",
-    "marca": "Eridanous",
+    "nome": "CRICH Gran Merenda",
+    "marca": "CRICH",
     "prezzo": 1.99,
     "prezzoPieno": null,
     "inOfferta": false,
     "sconto": null,
-    "quantita": 0.3996,
+    "quantita": 0.5,
     "unita": "kg",
-    "prezzoUnitario": 4.98,
-    "url": "https://www.lidl.it/p/eridanous-grissini-con-semi-di-girasole/p11150055",
-    "validoDal": "2026-11-08"
-   },
-   {
-    "nome": "Favorina Praline al cioccolato al latte con caramello salato",
-    "marca": "Favorina",
-    "prezzo": 1.99,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.2,
-    "unita": "kg",
-    "prezzoUnitario": 9.95,
-    "url": "https://www.lidl.it/p/favorina-praline-al-cioccolato-al-latte-con-caramello-salato/p11661903",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "Favorina Biscotti al cioccolato",
-    "marca": "Favorina",
-    "prezzo": 2.19,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.15,
-    "unita": "kg",
-    "prezzoUnitario": 14.6,
-    "url": "https://www.lidl.it/p/favorina-biscotti-al-cioccolato/p11029360",
-    "validoDal": "2026-11-11"
-   },
-   {
-    "nome": "Favorina Torroncini friabili alle mandorle e miele",
-    "marca": "Favorina",
-    "prezzo": 2.19,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.2,
-    "unita": "kg",
-    "prezzoUnitario": 10.95,
-    "url": "https://www.lidl.it/p/favorina-torroncini-friabili-alle-mandorle-e-miele/p11142344",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "Favorina Torroncini morbidi alle mandorle tostate",
-    "marca": "Favorina",
-    "prezzo": 2.19,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.2,
-    "unita": "kg",
-    "prezzoUnitario": 10.95,
-    "url": "https://www.lidl.it/p/favorina-torroncini-morbidi-alle-mandorle-tostate/p11146831",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "LAZZARONI Spighelle",
-    "marca": "LAZZARONI",
-    "prezzo": 2.19,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": null,
-    "unita": null,
-    "prezzoUnitario": null,
-    "url": "https://www.lidl.it/p/lazzaroni-spighelle/p11526105",
-    "validoDal": "2026-11-11"
-   },
-   {
-    "nome": "Favorina Torroncini alle mandorle ricoperti di cioccolato",
-    "marca": "Favorina",
-    "prezzo": 2.19,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.2,
-    "unita": "kg",
-    "prezzoUnitario": 10.95,
-    "url": "https://www.lidl.it/p/favorina-torroncini-alle-mandorle-ricoperti-di-cioccolato/p11527262",
-    "validoDal": "2026-11-11"
-   },
-   {
-    "nome": "Favorina Torrone friabile alle mandorle e miele",
-    "marca": "Favorina",
-    "prezzo": 2.29,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.2,
-    "unita": "kg",
-    "prezzoUnitario": 11.45,
-    "url": "https://www.lidl.it/p/favorina-torrone-friabile-alle-mandorle-e-miele/p11662963",
-    "validoDal": "2026-11-11"
-   },
-   {
-    "nome": "Favorina Torrone morbido alle mandorle tostate",
-    "marca": "Favorina",
-    "prezzo": 2.29,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.2,
-    "unita": "kg",
-    "prezzoUnitario": 11.45,
-    "url": "https://www.lidl.it/p/favorina-torrone-morbido-alle-mandorle-tostate/p11662975",
-    "validoDal": "2026-11-11"
-   },
-   {
-    "nome": "Frutta secca pralinata",
-    "marca": null,
-    "prezzo": 2.39,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.2,
-    "unita": "kg",
-    "prezzoUnitario": 11.95,
-    "url": "https://www.lidl.it/p/frutta-secca-pralinata/p11145350",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "SUNSILK Shampoo o balsamo",
-    "marca": "SUNSILK",
-    "prezzo": 2.49,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": null,
-    "unita": null,
-    "prezzoUnitario": null,
-    "url": "https://www.lidl.it/p/sunsilk-shampoo-o-balsamo/p11007414",
-    "validoDal": "2026-11-11"
-   },
-   {
-    "nome": "ERIDANOUS Peperoncini farciti",
-    "marca": "ERIDANOUS",
-    "prezzo": 2.49,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.15,
-    "unita": "kg",
-    "prezzoUnitario": 16.6,
-    "url": "https://www.lidl.it/p/eridanous-peperoncini-farciti/p11026548",
-    "validoDal": "2026-11-08"
-   },
-   {
-    "nome": "Deluxe Gorgonzola DOP e mascarpone",
-    "marca": "Deluxe",
-    "prezzo": 2.49,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.2,
-    "unita": "kg",
-    "prezzoUnitario": 12.45,
-    "url": "https://www.lidl.it/p/deluxe-gorgonzola-dop-e-mascarpone/p11031157",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "Deluxe Cocktail di mazzancolle tropicali",
-    "marca": "Deluxe",
-    "prezzo": 2.49,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.18,
-    "unita": "kg",
-    "prezzoUnitario": 13.83,
-    "url": "https://www.lidl.it/p/deluxe-cocktail-di-mazzancolle-tropicali/p11140191",
-    "validoDal": "2026-11-11"
-   },
-   {
-    "nome": "STAR Il Mio Gran Ragù",
-    "marca": "STAR",
-    "prezzo": 2.49,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.3598,
-    "unita": "kg",
-    "prezzoUnitario": 6.92,
-    "url": "https://www.lidl.it/p/star-il-mio-gran-ragu/p11142347",
-    "validoDal": "2026-12-16"
-   },
-   {
-    "nome": "Deluxe Misto funghi con porcini e speck",
-    "marca": "Deluxe",
-    "prezzo": 2.49,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.3502,
-    "unita": "kg",
-    "prezzoUnitario": 7.11,
-    "url": "https://www.lidl.it/p/deluxe-misto-funghi-con-porcini-e-speck/p11142434",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "Deluxe Alici panate",
-    "marca": "Deluxe",
-    "prezzo": 2.49,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.2,
-    "unita": "kg",
-    "prezzoUnitario": 12.45,
-    "url": "https://www.lidl.it/p/deluxe-alici-panate/p11144346",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "Deluxe Soufflè al cioccolato al cioccolato fondente con ripieno al pistacchio",
-    "marca": "Deluxe",
-    "prezzo": 2.49,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.2,
-    "unita": "kg",
-    "prezzoUnitario": 12.45,
-    "url": "https://www.lidl.it/p/deluxe-souffle-al-cioccolato-al-cioccolato-fondente-con-ripieno-al-pistacchio/p11146937",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "Deluxe Gorgonzola DOP e mascarpone con noci",
-    "marca": "Deluxe",
-    "prezzo": 2.49,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.17,
-    "unita": "kg",
-    "prezzoUnitario": 14.65,
-    "url": "https://www.lidl.it/p/deluxe-gorgonzola-dop-e-mascarpone-con-noci/p11147447",
-    "validoDal": "2026-11-04"
-   },
-   {
-    "nome": "Deluxe Crema alle nocciole",
-    "marca": "Deluxe",
-    "prezzo": 2.49,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.1899,
-    "unita": "kg",
-    "prezzoUnitario": 13.11,
-    "url": "https://www.lidl.it/p/deluxe-crema-alle-nocciole/p11149135",
-    "validoDal": "2026-11-11"
-   },
-   {
-    "nome": "WC NET Candeggina gel per WC",
-    "marca": "WC NET",
-    "prezzo": 2.49,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 1.3989,
-    "unita": "l",
-    "prezzoUnitario": 1.78,
-    "url": "https://www.lidl.it/p/wc-net-candeggina-gel-per-wc/p11149149",
-    "validoDal": "2026-11-01"
-   },
-   {
-    "nome": "ITALIAMO Olive Bella di Cerignola",
-    "marca": "ITALIAMO",
-    "prezzo": 2.49,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.2599,
-    "unita": "kg",
-    "prezzoUnitario": 9.58,
-    "url": "https://www.lidl.it/p/italiamo-olive-bella-di-cerignola/p11149311",
-    "validoDal": "2026-11-15"
-   },
-   {
-    "nome": "- Tramezzini di suino",
-    "marca": "-",
-    "prezzo": 2.59,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.2101,
-    "unita": "kg",
-    "prezzoUnitario": 12.33,
-    "url": "https://www.lidl.it/p/tramezzini-di-suino/p11140017",
-    "validoDal": "2026-11-11"
-   },
-   {
-    "nome": "Deluxe Camembert",
-    "marca": "Deluxe",
-    "prezzo": 2.69,
-    "prezzoPieno": null,
-    "inOfferta": false,
-    "sconto": null,
-    "quantita": 0.25,
-    "unita": "kg",
-    "prezzoUnitario": 10.76,
-    "url": "https://www.lidl.it/p/deluxe-camembert/p11008543",
-    "validoDal": "2026-11-04"
+    "prezzoUnitario": 3.98,
+    "url": "https://www.lidl.it/p/crich-gran-merenda/p11140123",
+    "validoDal": "2026-11-22"
    }
   ]
  },
